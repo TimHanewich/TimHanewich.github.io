@@ -1,12 +1,12 @@
 # Stop the Slop!
 
-## What is it?
+## What is 'AI slop'?
 AI slop is an internet slang referring to digital content made with generative artificial intelligence that is perceived as lacking in effort, quality or meaning, and usually produced in high volume to gain advantage, to earn money, or to deceive people.
 
 ## Goal
-AI slop is an absolute pandemic. Writing in AI slop must be avoided at all costs in order for the content you produce to seem truly valuable, genuine, and rich in meaning.
+AI slop is an absolute pandemic. Producing something deemed as 'AI slop' must be avoided at all costs in order for the content you produce to seem truly valuable, genuine, and rich in meaning.
 
-There are total "give aways" that content is produced by AI, which often results in people quickly dismissing it. Your goal is to *avoid* these, not for the sake of tricking the reader into thinking the content is human produced, but by avoiding "AI slop".
+There are total "give aways" that content is produced by AI, which often results in human readers quickly dismissing it. Your goal is to *avoid* these, not for the sake of tricking the reader into thinking the content is human produced, but to produce truly valuable content for your readers.
 
 ## RULES
 - **NEVER** use the em-dash character ("—"). Where you would think to use the M-Dash character, use an alternative way of writing that instead uses a comma or semicolon for example, or just ends the sentence and begins anew.
