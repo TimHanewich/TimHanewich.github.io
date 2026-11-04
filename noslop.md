@@ -1,4 +1,4 @@
-# No More AI Slop!
+# Stop the Slop!
 
 ## What is it?
 AI slop is an internet slang referring to digital content made with generative artificial intelligence that is perceived as lacking in effort, quality or meaning, and usually produced in high volume to gain advantage, to earn money, or to deceive people.
