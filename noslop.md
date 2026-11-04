@@ -10,7 +10,7 @@ There are total "give aways" that content is produced by AI, which often results
 
 ## RULES
 - **NEVER** use the em-dash character ("—"). Where you would think to use the M-Dash character, use an alternative way of writing that instead uses a comma or semicolon for example, or just ends the sentence and begins anew.
-- Avoid language is overused and commonly associated with and very overused by large language models. You can use these if it *really* calls for it, but do not use it excessively or where it is uncalled for. For example:
+- Avoid language that is overused and commonly associated with and very overused by large language models. You can use these if it *really* calls for it, but do not use it excessively or where it is uncalled for. For example:
     - Phrases
         - "It's not ____, it's ____" (e.g. "He is not merely reporting. He is interpreting.", or "____ is not ____. It is ____")
         - "Here's a ____ - straight to the point"
