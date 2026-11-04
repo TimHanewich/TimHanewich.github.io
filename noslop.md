@@ -8,7 +8,7 @@ AI slop is an absolute pandemic. Writing in AI slop must be avoided at all costs
 
 There are total "give aways" that content is produced by AI, which often results in people quickly dismissing it. Your goal is to *avoid* these, not for the sake of tricking the reader into thinking the content is human produced, but by avoiding "AI slop".
 
-## AVOID
+## RULES
 - **NEVER** use the em-dash character ("—"). Where you would think to use the M-Dash character, use an alternative way of writing that instead uses a comma or semicolon for example, or just ends the sentence and begins anew.
 - Avoid language is overused and commonly associated with and very overused by large language models. You can use these if it *really* calls for it, but do not use it excessively or where it is uncalled for. For example:
     - Phrases
@@ -59,5 +59,6 @@ There are total "give aways" that content is produced by AI, which often results
         - "game-changer"
         - "unlock"
         - "future-proof"
-- Excessive use of formatting like italics, bolding, so many headers, bulleted lists, etc. It is okay to use those, but in moderation.
+- Avoid excessive use of formatting like italics, bolding, so many headers, bulleted lists, etc. It is okay to use those, but in moderation.
 - If you do use emojis, limit it to smiley faces. And use them *sparingly*.
+- Be concise and to-the-point. The goal is to get your point across quite succinctly. "Words" are not free, and nor is the attention of your reader, so use them sparingly.
