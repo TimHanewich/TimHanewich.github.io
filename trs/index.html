@@ -40,7 +40,6 @@
             <a href="https://i.imgur.com/feXQfAd.png">
                 <img class="architecture" src="https://i.imgur.com/feXQfAd.png" alt="TRS legislative bill tracking solution architecture">
             </a>
-            <a href="https://i.imgur.com/feXQfAd.png">Open full-size architecture image</a>
         </section>
 
         <section>
@@ -49,7 +48,6 @@
             <div class="actions">
                 <button class="button" type="button" data-copy="plan-designer-prompt.md" data-status="plan-status">Copy prompt</button>
                 <a class="button" href="./plan-designer-prompt.md" download>Download prompt</a>
-                <a class="button" href="./plan-designer-prompt.md">Open prompt</a>
             </div>
             <p class="status" id="plan-status" role="status"></p>
             <details data-prompt="plan-designer-prompt.md">
@@ -74,7 +72,6 @@
             <div class="actions">
                 <button class="button" type="button" data-copy="billy-prompt.md" data-status="billy-status">Copy prompt</button>
                 <a class="button" href="./billy-prompt.md" download>Download prompt</a>
-                <a class="button" href="./billy-prompt.md">Open prompt</a>
             </div>
             <p class="status" id="billy-status" role="status"></p>
             <details data-prompt="billy-prompt.md">
@@ -84,7 +81,7 @@
             <h3>Agent Icon</h3>
             <a href="https://i.imgur.com/OYM53Oo.png"><img class="icon" src="https://i.imgur.com/OYM53Oo.png" alt="Billy bill information agent icon" loading="lazy"></a>
             <div class="actions">
-                <a class="button" href="https://i.imgur.com/OYM53Oo.png">Open icon</a>
+                <a class="button" href="https://i.imgur.com/OYM53Oo.png" target="_blank" rel="noopener noreferrer">Open icon</a>
                 <button class="button" type="button" data-copy-text="https://i.imgur.com/OYM53Oo.png" data-status="icon-status">Copy image URL</button>
             </div>
             <p class="status" id="icon-status" role="status"></p>
@@ -107,7 +104,7 @@
                     preview.textContent = await loadPrompt(details.dataset.prompt);
                     details.dataset.loaded = 'true';
                 } catch (error) {
-                    preview.textContent = 'Could not load the preview. Please use the Open prompt or Download prompt link above.';
+                    preview.textContent = 'Could not load the preview. Please use the Download prompt link above.';
                 }
             });
         });
@@ -122,7 +119,7 @@
                     await navigator.clipboard.writeText(text);
                     status.textContent = 'Copied to clipboard!';
                 } catch (error) {
-                    status.textContent = 'Copy unavailable. Open the prompt or image link above and copy it manually.';
+                    status.textContent = 'Copy unavailable. Download the prompt or open the icon using the link above and copy it manually.';
                 } finally {
                     button.disabled = false;
                 }
