@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="../assets/css/common.css">
+    </head>
+    <body>
+
+        <!--Background image-->
+        <div class="bg-img-cont">
+            <img class="bg-img" src="../images/mountain-bird-blur.jpg">
+            <div class="bg-img-cover"></div>
+        </div>
+        
+        <!--Back to portfolio-->
+        <p class="back-to-portfolio"><a href="../">return to home</a></p>
+
+        <h1 class="pg-title">Solution Portfolio</h1>
+
+        <!--Description-->
+        <div class="center-cont">
+            <p>In my role at Microsoft I work with State agencies on ideating, designing, and prototyping solutions to meet business needs. I'm sharing some of these prototype solutions below in the spirit of thought sharing.</p>
+        </div>
+
+        <!--Parole Kiosk-->
+        <div class="center-cont proj-cont">
+            <h2 class="sol-title">Parole Check In Kiosk</h2>
+            <h3 class="sol-customer">Kansas Department of Corrections</h3>
+            <p class="proj-desc">The medium between a State's probation/parole services and the constituents on parole. Parolees can log into a portal (website) on their personal devices and update the parole officer on life events as they happen. Upon arriving at a parole facility for their monthly parole appointment, they can also make these changes on a tablet in the waiting room.</p>
+            <img class="sol-img" src="https://github.com/TimHanewich/Power-Platform-Assets/raw/master/Demos/DOC-Parole-Check-In/images/kiosk-home.png">
+            <img class="sol-img" src="https://raw.githubusercontent.com/TimHanewich/Power-Platform-Assets/master/Demos/DOC-Parole-Check-In/images/parolee-view.png">
+        </div>
+
+        <!--Correspondence Management-->
+        <div class="center-cont proj-cont">
+            <h2 class="sol-title">Correspondence Management</h2>
+            <h3 class="sol-customer">New Mexico Environment Department</h3>
+            <p class="proj-desc">New Mexico's Environment Department receives requests for document signature via email. Previously, they had a staff member who would manually print these off and coordinate collecting signatures of four people at the agency. I designed and built a <b>correspondence management</b> prototype for the agency to alleviate their staff from this manual task.</p>
+            <p class="proj-desc">The prototype automatically handles the reception of documents, task routing, signature collections, and then delivery back to the original requestor via email. This minimizes the human interaction to only the areas in which it matters: reviewing and signing the documents.</p>
+            <iframe width="100%" height="500px" src="https://www.youtube.com/embed/rUPdXpRJKYA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+
+        <!--ImmuTrack-->
+        <div class="center-cont proj-cont">
+            <h2 class="sol-title">ImmuTrack</h2>
+            <p class="proj-desc">Amid the push for improving COVID-19 vaccination rates in the United States in the middle portion of 2021, I collaborated with Microsoft's State & Local Government industry team and Health Information Exchange <a href="https://www.crisphealth.org/">CRISP</a> to design and develop an early prototype of a immunization outreach platform.</p>
+            <p class="proj-desc">This system is designed to manage the outreach/marketing campaigns to at-risk state citizens through multiple mediums at scale. The system enables administrators to evaluate which state residents are at highest risk, establish recurring outreach schedules for these residents, and monitor communication, registration, and vaccination status for these residents.</p>
+            <img class="sol-img" src="../images/immutrack-case.PNG">
+            <img class="sol-img" src="../images/immutrack-dashboard.PNG">
+        </div>
+
+        <!--Managed Investment Routing-->
+        <div class="center-cont proj-cont">
+            <h2 class="sol-title">Managed Investment Routing</h2>
+            <h3 class="sol-customer">Georgia Technology Authority</h3>
+            <p class="proj-desc">Georgia Technology Authority's Enterprise Portfolio Management Office (EPMO) assists state agencies with the planning and procurement of large technology investments. State agencies submit applications to have an investment reviewed and this is routed through a set of procedures based upon several criteria.</p>
+            <p class="proj-desc">EPMO approached my team and described their need to streamline the investment routing process. I worked with administration to acutely understand their needs and the business process and logic behind this workflow. I carefully designed and developed a solution for EPMO that addressed everything they were looking to improve upon and more.</p>
+            <p class="proj-desc">Several project features:</p>
+            <ul class="proj-desc">
+                <li>Dynamic investment questionnaire</li>
+                <li>Embedded ingestion web app in the GTA EPMO website</li>
+                <li>Internal task routing based on investment type and scale</li>
+                <li>Automated EPMO to agency communication</li>
+                <li>Procurement review generation and viewing with granular telemetry</li>
+            </ul>
+            <img src="../images/epmo-info.PNG" class="sol-img">
+            <img src="../images/epmo-form.PNG" class="sol-img">
+        </div>
+        
+
+        <!--Resident Mail Processing-->
+        <div class="center-cont proj-cont">
+            <h2 class="sol-title">Offender Mail Processing</h2>
+            <h3 class="sol-customer">Kansas Department of Corrections</h3>
+            <p class="proj-desc">Kansas is looking to combat the spread of drugs and contraband through the offender mail system. Violating substances often enter the facility through the mail system. Kansas identified digitizing the mail system as an opportunity to solve this issue.</p>
+            <p class="proj-desc">I worked with Kansas' Department of Corrections on ideating and designing what a solution that would address these needs would look like on Microsoft's <b>Power Platform</b>. I designed a proof-of-concept of this system.</p>
+            <p class="proj-desc">A staff member at the Dept. of Corrections scans incoming offender mail with a mobile application. The contents (written word) are analyzed with optical character recognition and cognitive services and are assessed on five risk profiles: gang, weapon, drug, violence, and conduct. If any risk rating surpasses a specific threshold, facility administrators are alerted of this. Offenders later review the letters over a touch screen tablet.</p>
+            <img class="sol-img" src="../images/mail-dash-1.PNG">
+            <img class="sol-img" src="../images/mail-dash-2.PNG">
+
+            <a href="https://github.com/TimHanewich/Power-Platform-Assets/tree/main/Offender-Mail-Processing" target="_blank">
+                <div class="visit-btn" style="width: 300px;">Visit Resident Mail Processing</div>
+            </a>
+        </div>
+
+        <!--Offender Badge Generation-->
+        <div class="center-cont proj-cont">
+            <h2 class="sol-title">Offender Arrival & Booking</h2>
+            <h3 class="sol-customer">Kansas Department of Corrections</h3>
+            <p class="proj-desc">Kansas' Department of Corrections was searching for a modern system to migrate their offender booking workflow to. I designed and built an offender booking system on the Power Platform for Kansas.</p>
+            <p class="proj-desc">The system handles the entire booking process including mugshot capture, body marking/imager capture, demographics data input, badge generation, and infractiong logging.</p>
+            <img class="sol-img" src="../images/offender-badge.PNG">
+
+            <a href="https://github.com/TimHanewich/Power-Platform-Assets/tree/main/Offender-Mail-Processing" target="_blank">
+                <div class="visit-btn" style="width: 300px;">Visit Officer Badge Generation</div>
+            </a>
+        </div>
+
+        <!--Online Dispute Resolution-->
+        <div class="center-cont proj-cont">
+            <h2 class="sol-title">Online Dispute Resolution</h2>
+            <h3 class="sol-customer">Colorado Judicial Branch</h3>
+            <p class="proj-desc">Colorado's Judicial Branch was looking for a way to provide two parties the opportunity to settle a dispute <i>before</i> the case heads to the state court system. The department approached me and team with this vision and an ask for assistance in indentifying a suitable solution.</p>
+            <p class="proj-desc">I built a fully functioning early iteration of such a system on Microsoft's <b>Power Platform</b> using <b>Power Apps</b>, <b>Power Automate</b>, <b>Power Portals</b>, and core <b>HTML/CSS/JS</b>.</p>
+            <p class="proj-desc">The system provides the following functionality:</p>
+            <ul class="proj-desc">
+                <li>New dispute filing for the general public (custom data gathering for different types of disputes)</li>
+                <li>Account registration and dispute-lead invitation</li>
+                <li>Automated dispute stage progression</li>
+                <li>Asyncrhonous chat functionality between the plaintiff and defendant</li>
+                <li>Dispute moderation by an assigned Judicial staff member</li>
+                <li>Settlement offer proposal, acceptance, and counter offering support</li>
+            </ul>
+            <img class="sol-img" src="../images/odr-settled-case.PNG">
+        </div>
+
+        <!--Online Jury Questionnaire-->
+        <div class="center-cont proj-cont">
+            <h2 class="sol-title">Online Jury Questionnaire</h2>
+            <h3 class="sol-customer">Colorado Judicial Branch</h3>
+            <p class="proj-desc">Traditionally, Colorado's court system would print off jury questionnaire forms to prospective jury members, have them filled out via pencil or pen, and have a staff member manually enter this data into a system. The branch expressed a desire to digitize the manual process and automate where possible.</p>
+            <p class="proj-desc">I designed a flexible and robust proof of concept on Microsoft's Power Platform that would allow for the configuration and distrubution of questionnaires to Colorado's citizen population upon being called into jury service.</p>
+            <img src="../images/jury-questionnaire.PNG" class="sol-img">
+        </div>
+
+        <!--Request for leave-->
+        <div class="center-cont proj-cont">
+            <h2 class="sol-title">Request for Leave</h2>
+            <p class="sol-customer">State of Nebraska</p>
+            <p class="proj-desc">The State of Nebraska approached my broader Microsoft team regarding the need to modernize their time off requesting application for state employees. After initial discovery, requirements gathering, and collaborative design, I created a request for leave minimally viable product for the state to visual the Power Platform in such a use case.</p>
+            <p class="proj-desc">The solution fully supports the requesting leave process, approval routing, staffing forecasts, and team request reviewing.</p>
+            <img class="sol-img" src="../images/rfl.png">
+        </div>
+
+        <!--Employee onboarding/offboarding-->
+        <div class="center-cont proj-cont">
+            <h2 class="sol-title">Employee Onboarding/Offboarding</h2>
+            <h3 class="sol-customer">NM Aging and Long-Term Services Department</h3>
+            <p class="proj-desc">New Mexico's Aging and Long-Term Services Department (ALTSD) was looking for a central location to digitally store documents, details, and steps/procedures for the onboarding and offboarding of their employees. This is a solution that virtually any organization or agency would be able to make use of.</p>
+            <img class="sol-img" src="../images/onboarding-offboarding-checklist.PNG">
+        </div>
+
+
+        <!--Dead area-->
+        <div style="width: 50px; height: 100px;"></div>
+
+    </body>
+</html>
