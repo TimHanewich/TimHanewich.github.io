@@ -1,3 +1,10 @@
+---
+id: pi-uart
+title: 'Using UART between a Raspberry Pi Pico and Raspberry Pi 3b (Raspbian)'
+description: 'Wire and program a Raspberry Pi Pico and Raspberry Pi 3b to exchange data over UART.'
+date: 2024-07-18
+---
+
 # Using UART between a Raspberry Pi Pico and Raspberry Pi 3b (Raspbian)
 ![opening image](https://i.imgur.com/JYi7HVU.jpeg)
 

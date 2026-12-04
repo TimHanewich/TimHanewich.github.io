@@ -1,3 +1,10 @@
+---
+id: dataverse-application-users-api
+title: 'Zero Trust Dataverse: Securing Dataverse API Integrations with Service Principals and Application Users'
+description: 'Set up a service principal and Dataverse application user to authenticate API integrations.'
+date: 2026-01-30
+---
+
 # Zero Trust Dataverse: Securing Dataverse API Integrations with Service Principals and Application Users
 
 ![banner](https://i.imgur.com/v6oF4gR.png)

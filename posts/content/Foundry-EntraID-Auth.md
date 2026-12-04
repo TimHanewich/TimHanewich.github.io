@@ -1,3 +1,10 @@
+---
+id: foundry-entraid-auth
+title: 'How to use Microsoft Foundry via Entra ID Authentication (with Step-by-Step Screenshots)'
+description: 'Authenticate to Microsoft Foundry with Entra ID using a service principal and access token.'
+date: 2025-12-30
+---
+
 # How to use Microsoft Foundry via Entra ID Authentication (with Step-by-Step Screenshots)
 ![banner](https://i.imgur.com/BG8cw5B.jpeg)
 

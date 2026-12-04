@@ -1,3 +1,10 @@
+---
+id: the-understanding-gap
+title: 'The Understanding Gap'
+description: 'How AI agents can widen the gap between what we produce and what we understand.'
+date: 2026-05-12
+---
+
 # The Understanding Gap
 
 ![banner](https://i.imgur.com/dqhqm3g.png)

@@ -1,3 +1,10 @@
+---
+id: code-apps-how-to
+title: 'Power Apps Code Apps: A "Quick and Dirty" How-To Guide'
+description: 'Build a React app with Copilot and deploy it as a Power Apps Code App.'
+date: 2026-03-10
+---
+
 # Power Apps Code Apps: A "Quick and Dirty" How-To Guide
 ![opening](https://i.imgur.com/dCqWdsS.png)
 

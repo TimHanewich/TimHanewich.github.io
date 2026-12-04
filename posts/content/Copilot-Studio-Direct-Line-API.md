@@ -1,3 +1,10 @@
+---
+id: copilot-studio-direct-line-api
+title: 'Interact with your Copilot Studio Agents via the Direct Line API'
+description: 'Start conversations, send messages, and retrieve responses from Copilot Studio agents using Direct Line.'
+date: 2026-06-12
+---
+
 # Interact with your Copilot Studio Agents via the Direct Line API
 
 ![banner](https://i.imgur.com/epHlhDz.png)

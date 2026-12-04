@@ -1,3 +1,10 @@
+---
+id: fulfillment-in-struggle
+title: 'Fulfillment in Struggle'
+description: 'Exploring purpose, identity, and the value of challenge in an age of AI-driven abundance.'
+date: 2026-10-11
+---
+
 # Fulfillment in Struggle
 ![img](https://i.imgur.com/bBdPC8E.jpeg)
 

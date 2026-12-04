@@ -1,3 +1,10 @@
+---
+id: timhanewich-foundry
+title: 'How to Call Microsoft Foundry Services in C#'
+description: 'Use the TimHanewich.Foundry .NET library for model calls, conversations, tools, and authentication.'
+date: 2026-01-02
+---
+
 # How to Call Microsoft Foundry Services in C#
 ![banner](https://i.imgur.com/f4bzAhf.jpeg)
 

@@ -1,3 +1,10 @@
+---
+id: aida
+title: 'I wrote my own CLI-Based LLM Client: AIDA'
+description: 'Introducing AIDA, an open-source command-line assistant for interacting with language models and local files.'
+date: 2025-07-05
+---
+
 # I wrote my own CLI-Based LLM Client: AIDA
 ![AIDA banner](https://i.imgur.com/824qYfQ.png)
 

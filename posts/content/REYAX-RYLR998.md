@@ -1,3 +1,10 @@
+---
+id: reyax-rylr998
+title: 'How to use a REYAX RYLR998 LoRa Module with a Raspberry Pi Pico and Other Microcontrollers'
+description: 'Wire, configure, and exchange data with REYAX RYLR998 LoRa modules using MicroPython.'
+date: 2024-07-23
+---
+
 # How to use a REYAX RYLR998 LoRa Module with a Raspberry Pi Pico and Other Microcontrollers
 ![opening](https://i.imgur.com/r51HAFz.png)
 

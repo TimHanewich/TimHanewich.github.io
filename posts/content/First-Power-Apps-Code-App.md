@@ -1,3 +1,10 @@
+---
+id: first-power-apps-code-app
+title: 'Build Your First Power Apps Code App'
+description: 'A step-by-step guide to building, deploying, and connecting a Power Apps Code App to Dataverse.'
+date: 2026-04-13
+---
+
 # Build Your First Power Apps Code App
 ![banner](https://i.imgur.com/0nLHKiE.png)
 

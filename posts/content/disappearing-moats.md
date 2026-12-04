@@ -1,3 +1,10 @@
+---
+id: disappearing-moats
+title: 'Disappearing Moats'
+description: 'A reflection on AI, the erosion of professional advantages, and the need for empathy.'
+date: 2026-10-31
+---
+
 # Disappearing Moats
 
 ![img](https://i.imgur.com/R9LOgDf.jpeg)

@@ -1,3 +1,10 @@
+---
+id: azure-openai-sora
+title: 'How to use the Sora API for Video Generation in Azure OpenAI Service'
+description: 'Generate, monitor, and retrieve videos using the Sora API in Azure OpenAI.'
+date: 2025-06-21
+---
+
 # How to use the Sora API for Video Generation in Azure OpenAI Service
 ![sora](https://i.imgur.com/hDMSTZR.png)
 

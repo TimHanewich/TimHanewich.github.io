@@ -1,3 +1,10 @@
+---
+id: azure-ai-agents
+title: 'Building and Invoking AI Agents in Azure AI Foundry''s Agent Service'
+description: 'Create an agent in Azure AI Foundry and interact with it through the REST API.'
+date: 2025-07-15
+---
+
 # Building and Invoking AI Agents in Azure AI Foundry's Agent Service
 ![banner](https://i.imgur.com/KUwyb9Q.png)
 

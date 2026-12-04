@@ -1,3 +1,10 @@
+---
+id: will-ai-replace
+title: 'Will AI Take My Job?'
+description: 'A perspective on AI, job displacement, and the opportunities created by technological change.'
+date: 2023-03-13
+---
+
 !!! This is posted on Medium: https://timhanewich.medium.com/will-ai-take-my-job-6629b3199fdc !!!
 
 # Will AI Take My Job?

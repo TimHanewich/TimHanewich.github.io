@@ -1,3 +1,10 @@
+---
+id: thoughts-on-ai-august-2024
+title: 'My Thoughts on AI: August 2024'
+description: 'Reflections on AI adoption, commoditized inference, jobs, and the future of robotics.'
+date: 2024-08-02
+---
+
 # My Thoughts on AI: August 2024
 ![img](https://i.imgur.com/d47WcIu.jpeg)
 AI has already changed my world. As of August 2024, I rely on a large language model, typically the latest Llama model, to inform at least one key decision, refine my communication, or enhance my knowledge on a daily basis. It has truly become my "copilot". 

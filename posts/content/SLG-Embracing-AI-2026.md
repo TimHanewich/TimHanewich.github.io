@@ -1,3 +1,10 @@
+---
+id: slg-embracing-ai-2026
+title: 'AI Readiness in Government: 3 Practical Steps for 2026'
+description: 'Three practical steps government agencies can take to prepare their teams and projects for AI.'
+date: 2025-12-07
+---
+
 # AI Readiness in Government: 3 Practical Steps for 2026
 ![image](https://i.imgur.com/c8lO7ZI.png)
 

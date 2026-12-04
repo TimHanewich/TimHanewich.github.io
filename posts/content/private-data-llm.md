@@ -1,3 +1,10 @@
+---
+id: private-data-llm
+title: 'How to Use Private Data with Large Language Models'
+description: 'Explore how to provide relevant private data as context to a language model and consider data security.'
+date: 2023-09-21
+---
+
 # How to Use Private Data with Large Language Models
 With the massive rise of large language models in 2023, so many "conversation-based" services have spawned, giving users the ability to interact with data and other products through natural conversation. We now find ourselves in an era in which LLMs have transformed the way we interact with all kinds of data and information. Gone are the days of sifting through endless search results or deciphering complex user interfaces; now, all you need is natural language to begin exploring.
 
