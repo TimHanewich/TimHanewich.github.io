@@ -15,7 +15,7 @@ I've developed a MicroPython driver that allows developers to easily interface w
 [reyax.py](./reyax.py) provides an easy-to-use driver (helper) for interfacing with the [REYAX RYLR998 LoRa Module](https://reyax.com/products/RYLR998), allowing you to **easily** send data packets of information between two RYLR998 LoRa modules. I picked up two of these inexpensive modules [on Amazon](https://a.co/d/ebrZeHn)!
 
 ## UART Protocol
-The RYLR998 uses UART as the communication protocol. To understand how to use the RYLR998, it may be useful to first understand UART. Read more about the UART protocol and how to use it with a Raspberry Pi here: [Using UART between a Raspberry Pi Pico and Raspberry Pi 3b (Raspbian)](https://timhanewich.medium.com/using-uart-between-a-raspberry-pi-pico-and-raspberry-pi-3b-raspbian-71095d1b259f).
+The RYLR998 uses UART as the communication protocol. To understand how to use the RYLR998, it may be useful to first understand UART. Read more about the UART protocol and how to use it with a Raspberry Pi here: [Using UART between a Raspberry Pi Pico and Raspberry Pi 3b (Raspbian)](../pi-uart/).
 
 ## Wiring
 Wiring up an RYLR998 module to work with your microcontroller (I am using the Raspberry Pi Pico in this example) is very easy:

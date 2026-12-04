@@ -44,7 +44,7 @@ In capitalism, *everything* relies on a moat!
 Moats (your "edge") are extremely important in a capitalist economy! This is why young adults have pursued higher education for decades, investing in formal graduate programs to become more valuable in the job market; the knowledge and skills they gain are their "moat" relative to those without that education, allowing them to command a higher price (e.g. salary).
 
 ## Moats are Disappearing at the Hands of AI
-In my recent post, [*Fulfillment in Struggle*](https://timhanewich.medium.com/fulfillment-in-struggle-07d2b63caebc), I wrote about advances in AI that now allow it to perform much of the modern world's white-collar work.
+In my recent post, [*Fulfillment in Struggle*](../fulfillment-in-struggle/), I wrote about advances in AI that now allow it to perform much of the modern world's white-collar work.
 
 As AI advances and becomes readily available to everyone on the planet, most moats will quickly be filled:
 - A software developer spends years meticulously learning backend development. Employers value that expertise, helping the developer land a tech job and command a high salary. Suddenly, anyone with the latest AI model can replicate their work faster, cheaper, and better, often for mere pennies.
