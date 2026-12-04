@@ -589,6 +589,17 @@ a:hover {
     flex-shrink: 0;
 }
 
+.featured-title-stack {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.featured-wordmark {
+    width: 12rem;
+    max-width: 100%;
+    height: auto;
+}
+
 .featured-desc {
     font-size: 0.925rem;
     color: var(--text-secondary);
