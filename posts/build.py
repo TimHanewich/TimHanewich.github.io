@@ -39,11 +39,6 @@ def read_post(path):
         raise ValueError(f"{path.name}: invalid YAML metadata: {error}") from error
     if not isinstance(metadata, dict):
         raise ValueError(f"{path.name}: metadata must be a YAML mapping.")
-    if not isinstance(metadata.get("draft", False), bool):
-        raise ValueError(f"{path.name}: draft must be true or false (without quotes).")
-    if metadata.get("draft", False):
-        return None
-
     for key in ("id", "title", "description"):
         if not isinstance(metadata.get(key), str) or not metadata[key].strip():
             raise ValueError(f"{path.name}: {key} must be a non-empty string.")
@@ -138,8 +133,6 @@ def build(content_dir=POSTS_DIR / "content", template_path=POSTS_DIR / "template
     seen = set()
     for source in sorted(content_dir.glob("*.md")):
         post = read_post(source)
-        if post is None:
-            continue
         if post.id in seen:
             raise ValueError(f"{source.name}: duplicate article id '{post.id}'.")
         seen.add(post.id)

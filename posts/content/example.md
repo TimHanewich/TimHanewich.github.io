@@ -3,11 +3,9 @@ id: my-first-article
 title: 'My First Article'
 description: 'A short summary for the posts index and link previews.'
 date: 2026-12-03
-draft: true
 ---
 
-This is an unpublished example. Replace this content and metadata, then remove
-`draft: true` when you are ready to publish.
+This is an example article. Replace this content and metadata with your own.
 
 ## A section heading
 

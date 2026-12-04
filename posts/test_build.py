@@ -76,10 +76,10 @@ class BuildTests(unittest.TestCase):
         self.assertIn('<code class="language-text">https://youtu.be/4ocy2szvcbM', page)
         self.assertIn("https://youtu.be/invalid", page)
 
-    def test_dates_sort_newest_first_and_drafts_are_excluded(self):
+    def test_dates_sort_newest_first(self):
         for slug, extra in (
             ("undated", ""), ("older", "\ndate: 2025-01-01"),
-            ("newer", "\ndate: 2026-12-03"), ("hidden", "\ndraft: true")
+            ("newer", "\ndate: 2026-12-03")
         ):
             self.source(
                 f"{slug}.md",
@@ -89,14 +89,21 @@ class BuildTests(unittest.TestCase):
         index = self.page()
         self.assertLess(index.index('href="newer/"'), index.index('href="older/"'))
         self.assertLess(index.index('href="older/"'), index.index('href="undated/"'))
-        self.assertNotIn('href="hidden/"', index)
-        self.assertFalse((self.output / "hidden").exists())
 
-    def test_empty_collection_and_all_drafts_have_a_usable_index(self):
+    def test_legacy_draft_metadata_does_not_skip_or_reject_articles(self):
+        for value in ("true", "'true'"):
+            with self.subTest(value=value):
+                self.source(
+                    metadata="id: article\ntitle: Article\ndescription: Summary\n"
+                             f"draft: {value}"
+                )
+                self.build()
+                self.assertIn('href="article/"', self.page())
+                self.assertIn("<strong>body</strong>", self.page("article"))
+
+    def test_empty_collection_has_a_usable_index(self):
         self.build()
         self.assertIn("No articles published here yet", self.page())
-        self.source(metadata="draft: true")
-        self.build()
         self.assertIn("https://timhanewich.medium.com/", self.page())
 
     def test_rebuild_removes_stale_pages_but_preserves_assets_and_manual_pages(self):
@@ -115,12 +122,7 @@ class BuildTests(unittest.TestCase):
         self.assertEqual((manual / "index.html").read_text(encoding="utf-8"), "handwritten")
         self.assertIn("No articles published here yet", self.page())
 
-    def test_drafting_or_renaming_removes_previous_generated_page(self):
-        self.source()
-        self.build()
-        self.source(metadata="draft: true")
-        self.build()
-        self.assertFalse((self.output / "article").exists())
+    def test_renaming_removes_previous_generated_page(self):
         self.source()
         self.build()
         self.source(metadata="id: renamed\ntitle: Renamed\ndescription: Summary")
@@ -137,7 +139,6 @@ class BuildTests(unittest.TestCase):
             "id: con\ntitle: Bad\ndescription: Summary",
             "id: bad\ntitle: Bad",
             "id: bad\ntitle: Bad\ndescription: Summary\ndate: 2026-02-30",
-            "id: bad\ntitle: Bad\ndescription: Summary\ndraft: 'true'",
             "[not, a, mapping]",
             "title: [broken",
         ):

@@ -43,8 +43,8 @@ Your article goes here, in **Markdown**.
   slug; use lowercase letters, numbers, hyphens, or underscores.
 - `date` is optional and uses `YYYY-MM-DD`. Dated posts appear newest first;
   undated posts follow in filename order. A future date does not schedule a post.
-- Set `draft: true` to exclude an article from both the index and published pages.
-  `posts\content\example.md` is an unpublished starter you can copy.
+- Every valid `.md` file in `posts\content\` is built and listed on the posts
+  index. `posts\content\example.md` is a starter you can copy.
 - Tables, strikethrough, code blocks, images, and raw HTML are supported. A YouTube
   watch or share URL on its own line becomes a responsive embedded video.
 - Use site-root image paths such as `/images/my-photo.jpg`, or absolute URLs.
@@ -62,7 +62,7 @@ python posts\build.py
 This generates `docs\posts\index.html` and
 `docs\posts\<id>\index.html`. For example, `my-first-article` is served at
 `https://timh.ai/posts/my-first-article/`. The build removes stale generated pages
-for deleted, renamed, or newly drafted articles, but preserves other files.
+for deleted or renamed articles, but preserves other files.
 An empty collection produces an index with a link to Medium.
 
 Preview with the local server described above, then open
