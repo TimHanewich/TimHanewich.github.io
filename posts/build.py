@@ -157,8 +157,7 @@ def build(content_dir=POSTS_DIR / "content", template_path=POSTS_DIR / "template
         items.append(
             f'<li><a class="article-item" href="{post.id}/"><div class="article-body">'
             f'{time_html(post.published)}<h2 class="article-title">{escape(post.title)}</h2>'
-            f'<p class="article-description">{escape(post.description)}</p></div>'
-            '<span class="article-arrow" aria-hidden="true">&rarr;</span></a></li>'
+            f'<p class="article-description">{escape(post.description)}</p></div></a></li>'
         )
     index_content = (
         '<ul class="articles-list post-list">\n' + "\n".join(items) + "\n</ul>"
