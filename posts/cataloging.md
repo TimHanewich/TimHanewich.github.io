@@ -4,25 +4,25 @@
 - ~~2022-05-22 — Aletheia~~
 - ~~2022-09-27 — Power-Platform~~
 - ~~2023-02-17 — GPT-2~~
-- 2023-03-13 — will-ai-replace
-- 2023-09-21 — private-data-llm
+- 2023-03-13 — will-ai-replace — `C:\Users\timh\Downloads\Misc-Articles\will-ai-replace\readme.md`
+- 2023-09-21 — private-data-llm — `C:\Users\timh\Downloads\Misc-Articles\private-data-llm\readme.md`
 - ~~2023-10-31 — MPU6050~~
 - ~~2023-12-07 — psychology-of-money~~
-- 2024-07-18 — pi-uart
-- 2024-07-23 — REYAX-RYLR998
-- 2024-08-02 — Thoughts-on-AI-August-2024
-- 2025-06-21 — Azure-OpenAI-Sora
-- 2025-07-05 — AIDA
-- 2025-07-15 — Azure-AI-Agents
-- 2025-07-30 — When-AI-Replaces-You
-- 2025-12-07 — SLG-Embracing-AI-2026
-- 2025-12-30 — Foundry-EntraID-Auth
-- 2026-01-02 — TimHanewich.Foundry
-- 2026-01-30 — Dataverse-Application-Users-API
-- 2026-03-10 — Code-Apps-How-To
-- 2026-04-13 — First-Power-Apps-Code-App
-- 2026-05-12 — The-Understanding-Gap
-- 2026-06-12 — Copilot-Studio-Direct-Line-API
+- 2024-07-18 — pi-uart — `C:\Users\timh\Downloads\Misc-Articles\pi-uart\readme.md`
+- 2024-07-23 — REYAX-RYLR998 — `C:\Users\timh\Downloads\Misc-Articles\REYAX-RYLR998\readme.md`
+- 2024-08-02 — Thoughts-on-AI-August-2024 — `C:\Users\timh\Downloads\Misc-Articles\Thoughts-on-AI-August-2024\readme.md`
+- 2025-06-21 — Azure-OpenAI-Sora — `C:\Users\timh\Downloads\Misc-Articles\Azure-OpenAI-Sora\readme.md`
+- 2025-07-05 — AIDA — `C:\Users\timh\Downloads\Misc-Articles\AIDA\readme.md`
+- 2025-07-15 — Azure-AI-Agents — `C:\Users\timh\Downloads\Misc-Articles\Azure-AI-Agents\readme.md`
+- 2025-07-30 — When-AI-Replaces-You — `C:\Users\timh\Downloads\Misc-Articles\When-AI-Replaces-You\article.md`
+- 2025-12-07 — SLG-Embracing-AI-2026 — `C:\Users\timh\Downloads\Misc-Articles\SLG-Embracing-AI-2026\article.md`
+- 2025-12-30 — Foundry-EntraID-Auth — `C:\Users\timh\Downloads\Misc-Articles\Foundry-EntraID-Auth\article.md`
+- 2026-01-02 — TimHanewich.Foundry — `C:\Users\timh\Downloads\Misc-Articles\TimHanewich.Foundry\article.md`
+- 2026-01-30 — Dataverse-Application-Users-API — `C:\Users\timh\Downloads\Misc-Articles\Dataverse-Application-Users-API\article.md`
+- 2026-03-10 — Code-Apps-How-To — `C:\Users\timh\Downloads\Misc-Articles\Code-Apps-How-To\readme.md`
+- 2026-04-13 — First-Power-Apps-Code-App — `C:\Users\timh\Downloads\Misc-Articles\First-Power-Apps-Code-App\article.md`
+- 2026-05-12 — The-Understanding-Gap — `C:\Users\timh\Downloads\Misc-Articles\The-Understanding-Gap\article.md`
+- 2026-06-12 — Copilot-Studio-Direct-Line-API — `C:\Users\timh\Downloads\Misc-Articles\Copilot-Studio-Direct-Line-API\article.md`
 - ~~2026-09-30 — Reflection-AI-Changed-Me~~
-- 2026-10-11 — Fulfillment-in-Struggle
-- 2026-10-31 — disappearing-moats
+- 2026-10-11 — Fulfillment-in-Struggle — `C:\Users\timh\Downloads\Misc-Articles\Fulfillment-in-Struggle\article.md`
+- 2026-10-31 — disappearing-moats — `C:\Users\timh\Downloads\Misc-Articles\disappearing-moats\article.md`
