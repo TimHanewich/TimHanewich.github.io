@@ -393,10 +393,14 @@
                     body.className = 'article-body';
                     const date = item.querySelector('.article-date');
                     if (date) body.appendChild(date.cloneNode(true));
-                    const title = document.createElement('div');
+                    const title = document.createElement('h2');
                     title.className = 'article-title';
                     title.textContent = item.querySelector('.article-title').textContent;
                     body.appendChild(title);
+                    const description = document.createElement('p');
+                    description.className = 'article-description';
+                    description.textContent = item.querySelector('.article-description').textContent;
+                    body.appendChild(description);
                     a.appendChild(body);
                     list.appendChild(a);
                 });

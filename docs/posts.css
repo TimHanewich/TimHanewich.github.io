@@ -168,12 +168,6 @@
     border-top: 0;
 }
 
-.article-description {
-    margin-top: 0.5rem;
-    color: var(--text-secondary);
-    font-size: 0.95rem;
-}
-
 .posts-footer {
     display: flex;
     justify-content: center;
