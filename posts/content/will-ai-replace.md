@@ -5,8 +5,6 @@ description: 'A perspective on AI, job displacement, and the opportunities creat
 date: 2023-03-13
 ---
 
-!!! This is posted on Medium: https://timhanewich.medium.com/will-ai-take-my-job-6629b3199fdc !!!
-
 # Will AI Take My Job?
 ![robot applying for job](https://builtin.com/cdn-cgi/image/f=auto,quality=80,width=752,height=435/https://builtin.com/sites/www.builtin.com/files/styles/byline_image/public/artificial-intelligence-impact-jobs.jpg)
 
