@@ -197,7 +197,6 @@ a:hover {
     font-size: 1.2rem;
     color: rgba(255, 255, 255, 0.85);
     line-height: 1.6;
-    max-width: 480px;
 }
 
 .hero-actions {
@@ -360,7 +359,6 @@ a:hover {
     font-size: 1.1rem;
     color: var(--text-secondary);
     line-height: 1.8;
-    max-width: 650px;
     margin-bottom: 3rem;
 }
 
