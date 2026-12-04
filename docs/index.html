@@ -385,7 +385,7 @@
                     list.innerHTML = '<p class="articles-loading">No articles published yet.</p>';
                     return;
                 }
-                Array.from(items).slice(0, 8).forEach(item => {
+                Array.from(items).slice(0, 6).forEach(item => {
                     const a = document.createElement('a');
                     a.href = new URL(item.getAttribute('href'), new URL('/posts/', window.location.href)).href;
                     a.className = 'article-item reveal';
@@ -398,10 +398,6 @@
                     title.textContent = item.querySelector('.article-title').textContent;
                     body.appendChild(title);
                     a.appendChild(body);
-                    const arrow = document.createElement('i');
-                    arrow.className = 'fas fa-arrow-right article-arrow';
-                    arrow.setAttribute('aria-hidden', 'true');
-                    a.appendChild(arrow);
                     list.appendChild(a);
                 });
                 list.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
