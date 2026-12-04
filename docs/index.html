@@ -267,21 +267,6 @@
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer" id="connect">
-        <div class="footer-inner">
-            <div class="footer-links">
-                <a href="https://github.com/timhanewich" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/timhanewich/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://twitter.com/timhanewich" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                <a href="https://timhanewich.medium.com/" target="_blank" rel="noopener" aria-label="Medium"><i class="fab fa-medium"></i></a>
-                <a href="https://www.nuget.org/profiles/TimHanewich" target="_blank" rel="noopener" aria-label="NuGet"><i class="fas fa-cube"></i></a>
-                <a href="https://www.npmjs.com/~timhanewich" target="_blank" rel="noopener" aria-label="npm"><i class="fab fa-npm"></i></a>
-            </div>
-            <p class="footer-copy">&copy; <span id="year"></span> Tim Hanewich</p>
-        </div>
-    </footer>
-
     <script>
         // Fetch public repo count from GitHub API
         fetch('https://api.github.com/users/TimHanewich')
@@ -293,9 +278,6 @@
                 }
             })
             .catch(() => {});
-
-        // Dynamic year
-        document.getElementById('year').textContent = new Date().getFullYear();
 
         // Nav: frosted glass on scroll
         const nav = document.getElementById('nav');
