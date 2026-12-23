@@ -14,16 +14,25 @@
         - Opus in March 2026 vs Deceber 2026, same prompt: https://x.com/alexalbert__/status/2135100921264971953?a=VroawBnzz6nNTrc5CxA&s=20
         - Anthropic themselvses having comparison of work getting done early to late.
         - Astra understanding hand writing without seeing page: https://x.com/skalskip92/status/2132156440534270400?a=O5xewPoI8z-HwrFqAFU&s=20
-    - A superior species
-        - SkyDive consumer product for automating on computer: https://x.com/malonehedges/status/2132557433314939321?a=KCfrCkEG7CcCYJkb_0k&s=20
+    - Juxstaposition of advent of greatest creative capability ever conceived and the lowest value in creating ever.
+        - Why create something if someone can create it just after you? 
+            - No moats.  Look at GTA 6 for PC. There within weeks, now being modded.
+            - Young people not seeing incentives to pursue something. https://x.com/cabenX/status/2133152262532854264?a=-ID-5w_30UAOFR3z8WY&s=20
+        - I feel a lack of motivation to create. Before: the feeling of reasoning thrugh a hard problem, incentive of solving it, a lasting skill and accomplishment. Worth the investment of energy. All gone away. 
+        - And the "I am a good prompt engineer" argument is breaking down. 
+            - xQc is building games by screaming at his agent.
+            - Agents themselves are now more effective at prompting agents. https://x.com/elonmusk/status/2131482624455745896 
+    - A superior species. **We are in the singularity**
         - "Super intelligence" being smarter than one human but not smarter than all. This is seeming to be *correct in principle* but *incorrect in practice*. e.g. millions of phd level people around the clock working on something for super cheap. Even if each of the million have the same brain power as the best human, just never could do that. Advantages AI has: **scalable**, **cheap**, **works around the clock**, **not distracted by life stuff**.
+        - And it is available for the avg. consumer. SkyDive consumer product for automating on computer: https://x.com/malonehedges/status/2132557433314939321?a=KCfrCkEG7CcCYJkb_0k&s=20
 - My predictions
     - Long term vs short term
         - Short term: turbulence like what Bill Gates says
-        - Long term: deflationary. Lower cost. 
-    - The "new economy": human value laced in.
-        - Example = someone paying for at-home nurse
-        - Example = robot racing not being popular, people cant relate. AI Chess not being popular, people can't relate.
+        - Long term (see [my comments](https://github.com/TimHanewich/life/releases/download/d8972d90/Tim_Hanewich_AI_Opinions_SLED_SE_Chat_2026-12-15.md)): 
+            - deflationary. Lower cost. 
+            - The "new economy": human value laced in.
+                - Example = someone paying for at-home nurse
+                - Example = robot racing not being popular, people cant relate. AI Chess not being popular, people can't relate.
 - Where I am focusing my time
     - Tease it: areas that are truly scarce.
     - But say article next week.
