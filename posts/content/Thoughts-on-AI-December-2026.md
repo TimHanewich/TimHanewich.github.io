@@ -1,3 +1,10 @@
+---
+id: thoughts-on-ai-december-2026
+title: 'My Thoughts on AI in December 2026'
+description: 'A reflection on AI agents, the changing meaning of creativity and skills, and the path toward a future of abundance.'
+date: 2026-12-25
+---
+
 # My Thoughts on AI in December 2026
 We have now arrived at the very end of the year which, with things slowing down, has given me the opportunity for some reflection on the past year and what may be ahead in 2027 and beyond. While I've certainly been reflecting over the past twelve months, it isn't often I get a quiet period of several days strung together in relative calmness to do so.
 
