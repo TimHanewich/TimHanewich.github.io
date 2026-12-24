@@ -289,3 +289,10 @@ It will then eventually be realized that the reality is AI is performing not onl
 With this realization, it will become rather clear that the economic value that humans can provide is dimminishing relatively to the value that AI can provide. Professionals with credentials such as Masters or PhDs in a domain will no longer derive economic value from that credential because no matter how knowledeable or capable they are at that domain, AI is more knowledgeable, more capable, for far cheaper. I anticipate this will be a very trying time for much of humanity as we are separated from the job, role, or income-producing activity that was seen as our identity for so long; this is a time we will have to have empathy for one another, which I described in [my previous post](../disappearing-motes).
 
 The realization at a large scale that the humans are no longer the ones driving most work/decisions that drive economic input and are instead "along for the ride" will be where the "short term" prediction I laid out will begin to transition into the "long term" one I laid out above. And this will be for the better! As Bill Gates points out, I believe there will be "turbulent" times ahead in the short term as we adapt our economy and society around this newfound invention, the greatest invention in the history of humanity; but once we get through those trying times, we will reach abundance in the long term.
+
+## What to do?
+And now, potentially the most important question that I have asked myself one hundred times and feel I do not yet have a strong answer for: **what to do right now**?
+
+Where should we be investing skills? What domains should we be focused on? What things we do today will become irrelevant in the future? 
+
+As I said above, predicting the future in such an unprecentented moment is so challenging! But, I think I *may* have a somewhat-high degree of confidence in some areas becoming more relevant/important as we enter into this next era. I'll share those in a follow up post.
