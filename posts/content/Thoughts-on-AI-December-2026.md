@@ -4,11 +4,11 @@
 - Opening: 
     - Comparison with August 2024 Thoughs on AI
     - This will be *look back* on 2026 and I will release another one on looking *ahead* on 2027.
-    - Mathematics is first to be vaporized.
 - Most striking things to me
     - Mathematics was vaporized: 
         - A) the agents being able to do that and 
         - B) peoples response to it. 
+        - C) what was it really about? Discovery? Or a field as a means of personal achievement. No shame in the latter...
         - Not sure waht surprised me more.
     - Pace of change only seems to be increasing.
         - Opus in March 2026 vs Deceber 2026, same prompt: https://x.com/alexalbert__/status/2135100921264971953?a=VroawBnzz6nNTrc5CxA&s=20
@@ -36,3 +36,69 @@
 - Where I am focusing my time
     - Tease it: areas that are truly scarce.
     - But say article next week.
+
+
+
+
+
+
+
+
+
+
+
+
+# My Thoughts on AI in December 2026
+We have now arrived at the very end of the year which, with things slowing down, has given me the opportunity for some reflection on the past year and what may be ahead in 2027 and beyond. While I've certainly been reflecting over the past twelve months, it isn't often I get a quiet period of several days strung together in relative calmness to do so.
+
+In this period of calmness, I stumbled upon my article from August of 2024, [My Thoughts on AI in August 2024](../thoughts-on-ai-august-2024), in which I shared my, in hindsight, somewhat nieve thoughts and predictions on what at the time was the very early stages of the AI boom we find ourselves in now. Several things I got right and still would reaffirm today; some things I got right *in that time*, but have since been proven incorrect on; and some things I feel I got completely wrong.
+
+It is *amazing* to me how much has changed in less than 2.5 years since that article. There are so many opinions, predictions, and emotions that I have felt in that time, the strongest of which have spawned only most recently this year, that I will do my best unpacking in this post.
+
+This article is a retrospective of recent history. I'll share my thoughts in three sections:
+1. The AI developments I've found most remarkable
+2. My predictions for the future of the world economy
+3. Looking ahead, where I will focus my energy and time
+
+This article does not necessarily represent the views of my employer or any other organization I am affilitated with.
+
+## Most Remarkable AI Developments
+2026 has been packed with such a high degree of technological progress in the field of AI I do not even know where to begin!
+
+### Coding Agents
+I'll start in March 2026. March 2026 marked the first time I got my hands on and directly experienced a [coding agent](), in my case the [GitHub Copilot CLI](). I've [written about coding agents before and their power](), but I will never forget the mind-warping effect using the product had on me. 
+
+For the first time, it became obvious that you can *truly* delegate not a particular task, but *problem-solving* and *reasoning* and *cognition* to an advanced large language model, supported and given capabilities via a coding agent harness. I recall watching it build an app of heavy complexity within minutes; I was not impressed by the app, I was impressed by how the app was created. The agent clearly demonstrated the ability to reason, problem solve through obstacles and challenges, and develop novel solutions to novel problems.
+
+What was even more of a mind-warp for me was educating myself on the latest features and capabilities that Microsoft's product group was shipping to the public: [skills](). This was the first moment I realized that the *new feature* that was being shipped by Redmond was *not* code that extended a product with a new feature, but *plain-english instructions* for how an AI should behave to build out whatever feature the user asked for. The vote of confidence an individual in the field (where I work) gives to AI in problem solving is one thing, but to see our product group themselves focus energy not on building new capabilities, but on building *instructions* for AI to build new capabilities and shipping those instructions, that was certainly an inflection point. A clear indicator in where which basket(s) we are placing our eggs in.
+
+### Mathematics was "Vaporized"
+In October 2026, and in the following months, OpenAI and Anthropic both have been releasing a series of papers detailing proofs of famous problems that have been open for decades and sometimes even centuries. These are mathematical problems that the worlds brightest mathematicisions across numerous generations have been chipping away at, trying to solve, with no success. For example: the [Riemann hypothesis](), [Navier-Stokes](), and [VP=VNP]().
+
+This event, I believe, is one of the most striking of 2026, for a few reasons:
+1. It is an incredible demonstration of the raw intellectual power agents, but more specifically *swarms* of agents, have.
+2. The negative response to the discoveries, both by mathematicians within the field and external observers.
+
+#1 is obvious. The solution of *many* [millenium prize problems]() in such a short span of time as a "side-hustle" demonstration by OpenAI/Anthropic is astonishing and a testament to the intellectual prowess these models possess at pushing the frontier - more on that later. Swarms of agents have clearly demonstrated a greater intellectual capability in a matter of months than swarms of the world's greatest human minds could achieve for hundreds of years.
+
+But #2 I feel is where I feel the most interesting and consequential questions reside. Mathematics, like almost any intellectual-frontier STEM field, has long positioned itself as the frontier of capability, the frontier of achievement, with the purpose of advancing human capabilities, benefitting all other industries/sectors and STEM-related fields. Mathematic discovery, therefore, was viewed as "points on the scoreboard" in this direction. Every new breakthrough and discovery was viewed as an achievement by the community, a step in the right direction, and evidence of the importance of the field.
+
+So a greater amount of mathematical discovery and achievement in the past 3 months than in the past 30 years combined - you would think news of this would be welcomed by residents of the industry. It wasn't. It was met with a mixture of emotions: rejection, resentment, confusion, and solace.
+
+![fury](https://i.imgur.com/kBBTVMe.png)
+
+![pledge](https://i.imgur.com/mVdbobF.png)
+
+![cries](https://i.imgur.com/lzdM9xU.png)
+
+Amongst the greatest discovery within a field *about* discovery, this particular discovery, because of where it came from, is not being welcomed. I believe this is maybe one of the most striking phenomena of 2026 which will likely set a precedent for decades to come across a number of industries.
+
+The dismissal of these discoveries and proofs *because* they originate from an AI (of seemingly greater intelligence/capability) calls question on the motivating factors of mathematicians. Was it ever really about discovery? Was it ever really about pushing the frontier of humanity forward? Or, for these individuals, was it moreso about personal achievement, prestige, and intellectual pride *in pursuit of* the mathematical discovery, with the discovery itself being a secondary, fortunate by-product?
+
+Moments like these are unprecedented. But if we reflect, it gives us a very special opportunity to look in the mirror and ask ourselves what all of this was ever really about in the first place. Have we become a society in which achivement, prestige, fortune, and work have become such a part of our identity that is now our *primary* goal? The service of self?
+
+I am not pretending that I cannot understand, have empathy for, or even relate to the emotions these mathematicians are experiencing; I certainly can. In fact, I feel the amount of empathy I have for them is greater than that of the average person. 
+
+Capitalism has *trained* us to behave in this way for many generations. The free market has *rewarded* individuals who behave in this way. In a [previous post of mine](../fullfillment-in-struggle), I touched on how the "playbook" has always been *good grades in school --> good university --> good internships --> good jobs*.  Your investment of time and energy into making yourself more capable made you a scarce resource, commanding a higher earning potential than someone who hadn't. Now that playbook is breaking down as the end product of this system, an intellectual and capable human being, is *no longer* the only means to intellectual output in this new world.
+
+The effects AI has had on mathematics and and the resulting reaction to these effects one was of the most striking and interesting events of 2026, one I feel we should reflect on; what we learn about ourselves may be more valuable than what has been learned about mathematics anyway.
