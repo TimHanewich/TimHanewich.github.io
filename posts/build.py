@@ -117,6 +117,28 @@ def youtube_embed(state, start_line, end_line, silent):
     return True
 
 
+def x_embed(state, start_line, end_line, silent):
+    if state.sCount[start_line] - state.blkIndent >= 4:
+        return False
+    start = state.bMarks[start_line] + state.tShift[start_line]
+    line = state.src[start:state.eMarks[start_line]].strip()
+    match = re.fullmatch(
+        r"https?://(?:www\.|mobile\.)?(?:x\.com|twitter\.com)/"
+        r"([A-Za-z0-9_]{1,15})/status/(\d+)(?:\?[^\s<>#]*)?(?:#[^\s<>]*)?",
+        line,
+    )
+    if not match:
+        return False
+    if silent:
+        return True
+    url = f"https://twitter.com/{match[1]}/status/{match[2]}"
+    token = state.push("html_block", "", 0)
+    token.content = f'<blockquote class="twitter-tweet"><a href="{url}">View post on X</a></blockquote>\n'
+    token.map = [start_line, start_line + 1]
+    state.line = start_line + 1
+    return True
+
+
 def build(content_dir=POSTS_DIR / "content", template_path=POSTS_DIR / "template.html",
           output_dir=POSTS_DIR.parent / "docs" / "posts"):
     if not content_dir.is_dir():
@@ -142,6 +164,7 @@ def build(content_dir=POSTS_DIR / "content", template_path=POSTS_DIR / "template
 
     markdown = MarkdownIt("commonmark").enable(["table", "strikethrough"])
     markdown.block.ruler.before("paragraph", "youtube_embed", youtube_embed, {"alt": ["paragraph"]})
+    markdown.block.ruler.before("paragraph", "x_embed", x_embed, {"alt": ["paragraph"]})
     pages = {}
     items = []
     for post in posts:
@@ -150,6 +173,9 @@ def build(content_dir=POSTS_DIR / "content", template_path=POSTS_DIR / "template
                 and tokens[0].tag == "h1" and tokens[1].content == post.title):
             tokens = tokens[3:]
         content = markdown.renderer.render(tokens, markdown.options, {})
+        if any(token.type == "html_block" and token.content.startswith('<blockquote class="twitter-tweet">')
+               for token in tokens):
+            content += '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>\n'
         pages[post.id] = render_page(
             template, post.title, post.description, content, "../../",
             f"{post.id}/", post.published
