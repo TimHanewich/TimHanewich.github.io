@@ -18,11 +18,11 @@
         - Why create something if someone can create it just after you? 
             - No moats.  Look at GTA 6 for PC. There within weeks, now being modded.
             - Young people not seeing incentives to pursue something. https://x.com/cabenX/status/2133152262532854264?a=-ID-5w_30UAOFR3z8WY&s=20
-        - I feel a lack of motivation to create. Before: the feeling of reasoning thrugh a hard problem, incentive of solving it, a lasting skill and accomplishment. Worth the investment of energy. All gone away. 
         - And the "I am a good prompt engineer" argument is breaking down. 
             - xQc is building games by screaming at his agent.
             - Agents themselves are now more effective at prompting agents. https://x.com/elonmusk/status/2131482624455745896 
-    - A superior species. **We are in the singularity**
+        - I feel a lack of motivation to create. Before: the feeling of reasoning thrugh a hard problem, incentive of solving it, a lasting skill and accomplishment. Worth the investment of energy. All gone away. 
+    - A superior species. **SuperIntelligence**
         - "Super intelligence" being smarter than one human but not smarter than all. This is seeming to be *correct in principle* but *incorrect in practice*. e.g. millions of phd level people around the clock working on something for super cheap. Even if each of the million have the same brain power as the best human, just never could do that. Advantages AI has: **scalable**, **cheap**, **works around the clock**, **not distracted by life stuff**.
         - And it is available for the avg. consumer. SkyDive consumer product for automating on computer: https://x.com/malonehedges/status/2132557433314939321?a=KCfrCkEG7CcCYJkb_0k&s=20
 - My predictions
@@ -99,7 +99,7 @@ Moments like these are unprecedented. But if we reflect, it gives us a very spec
 
 I am not pretending that I cannot understand, have empathy for, or even relate to the emotions these mathematicians are experiencing; I certainly can. In fact, I feel the amount of empathy I have for them is greater than that of the average person. 
 
-Capitalism has *trained* us to behave in this way for many generations. The free market has *rewarded* individuals who behave in this way. In a [previous post of mine](../fullfillment-in-struggle), I touched on how the "playbook" has always been *good grades in school --> good university --> good internships --> good jobs*.  Your investment of time and energy into making yourself more capable made you a scarce resource, commanding a higher earning potential than someone who hadn't. Now that playbook is breaking down as the end product of this system, an intellectual and capable human being, is *no longer* the only means to intellectual output in this new world.
+Capitalism has *trained* us to behave in this way for many generations. The free market has *rewarded* individuals who behave in this way. In a [previous post of mine](../fullfillment-in-struggle), I touched on how the "playbook" has always been *good grades in school --> good university --> good internships --> good jobs*.  Your investment of time and energy into making yourself more capable made you a scarce resource, commanding a higher earning potential than someone who hadn't. Your value was largely determined by how rare you have made yourself by virtue of your capability in a given field. Now that playbook is breaking down as the end product of this system, an intellectual and capable human being, is *no longer* the only means to intellectual output in this new world.
 
 The effects AI has had on mathematics and and the resulting reaction to these effects one was of the most striking and interesting events of 2026, one I feel we should reflect on; what we learn about ourselves may be more valuable than what has been learned about mathematics anyway.
 
@@ -142,4 +142,73 @@ https://x.com/mustafasuleyman/status/2131501385678225431?R5=CktGoX4uJc-3WTH3EeA&
 
 Like I said above, the most impressive aspect of these I feel is not the product itself or whatever was produced, it was *how* the model got to the resulting product. I know myself first hand just how sophisticated code can get, even for my, in comparison, extremely simple projects. And as the code needs to get more complex, its creator must apply strong problem solving skills, strong reasoning skills, high level architecture skills, etc. to achieve this. To produce these results, the latest frontier models must truly be intellectual to a point that, at this point, is beyond my own comprehension and beyond the comprehension of most of society.
 
-The pace of advancement only seems to be increasing. And my perception of the latest advancements is less of *"this tool become more helpful to me"* to *"this model is far more intelligent than me"*.
+The pace of advancement only seems to be increasing. And my perception of the latest advancements is less of *"this tool became more helpful to me"* and more of *"this model is more intelligent than me"*.
+
+### The Creator's Paradox
+I have spent *a lot* of time creating over the past years. A lot of time sitting in front of my computer, studying disciplines (coding, electrical engineering, etc.), learning, applying what I have learned, building, troubleshooting, deploying, etc. 
+
+My git (code) contributions in the pre-AI era, prior to the rise of large language models that made building effortless:
+
+![git contributions](https://i.imgur.com/eKxizwN.png)
+
+In those times, and even until recent times with AI, my hunger for *creating* was voracious. I would observe problems in the world, develop novel concepts for solving them, take things apart, put things together, experiment with new tools, new code, new libraries, along the way learning so much. This gave me more knowledge, made me more capable, and were skills that I felt I was adding to my capability list that, because of how difficult all of this is, would make me more valuable throughout the remainder of my career.
+
+And now, at the end of 2026, creation has truly been democratized. Anybody, regardless of their knowledge, intellect, capability, or experience, can seemingly create any digital (and now becoming physical) asset they are looking for only by asking an AI to build it for them.
+
+People are building entire digtial worlds of mind-blowing complexity, only be asking for them:
+
+https://x.com/Leo_Elory/status/2134018037150023849?WB=Wh6N6CcrObbSJOBSPBI&s=20
+
+https://x.com/BlendiByl/status/2133817220274991531?WB=5X184pahLl7wLPgHteY&s=20
+
+And building in the physical world:
+
+https://x.com/chesterzelaya/status/2131559326229926144?RO=5ptwSGVLB9dLBwfVqqI&s=20
+
+I recall seeing this post by Greg Brockman, president at OpenAI:
+
+https://x.com/gdb/status/2134185146978902229?AN=Ja5Op5VfBdwrIW_Y3WE&s=20
+
+Greg is right - more can now be created by less. *Anybody* can now create infinite possibilities with almost zero investment of time, energy, and money simply by asking for it. The floodgates have opened. Creating has never been democratized like it has been today. The path to creating has never been easier than it is today. But amongst this, **my motivation to create has taken a steep dive in 2026**. 
+
+I've spent a significant amount of time reflecting on why this is. It reminds me very much of the mathematician dilmena discussed above. I will do my best to explain below, but can be summarized in three words: **pride**, **product**, and **skills**
+
+**Pride**: reflecting on my years of creating, I can make the observation that the *end result* maybe was never the entire goal of me embarking on the endeavor in the first place. While that was the leading motivating factor to begin with, the journey of creating I eventually began to enjoy even more: the troubleshooting, the problem solving, the reasoning, etc. This is what engineering is, or at least was; applying intellect to solve challenging problems with novel solutions.
+
+Creating something challenging always left me with a feeling of personal pride. That "ah-ha" moment once you figure something out after reasoning through something for so long. The satisfaction of acquiring a new skill that you can repurpose on other projects down the line. I wrote about it in [my previous post "Fullfillment in Struggle"](../fullfillment-in-struggle): humans thrive on overcoming challenges. The "I did that" and "I turned a challenge into a solution" feeling is often what drives the dopamine response in our brains.
+
+In comparison to years past, I feel little to no pride after receiving an amazing app after investing only the time and energy of writing a *"write me an amazing app"* prompt. [This post by Raffaele Pizzari](https://pixari.dev/posts/when-the-hard-part-was-the-point/) puts this into words better than I can.
+
+**Product**: in addition to the personal satisfaction I was gaining (pride) by creating, there was also the long-lasting residual benefit of whatever asset you created providing value to those consuming it. By creating a novel solution to a challenging problem, you, as an inventor, unlocked new value in providing that solution to the market. The amount of value was determined by various factors, but for the most part, the product you created realized value by it being unique, special, rare, or a combination of the three. Those factors served as your "mote", a reward for your heavy investment of time and energy into producing the product.
+
+This has gone away. Anything you are able to produce with minimal investment of energy, you must bear in mind that *someone else* can just as easily produce with minimal investment of energy. Motes, in comparison to before, no longer exist in the digital realm. 
+
+Amongst of sea of creators that are *also* producing an asset (or can produce said asset at a moments notice with little effort), the value of that asset quickly drops to near-zero as it becomes [commoditized](https://www.investopedia.com/terms/c/commoditization.asp). 
+
+In supply and demand, more entrants to a market shifts the supply curve shifts towards the right, resulting in a **a greater quantity** of goods at a **lower price (value)**: 
+
+![supply and demand](https://i.imgur.com/gswIEFZ.png)
+
+Even if that time and energy needed to create that product is, thanks to AI, lower than ever, why create it if the product itself will drive little to no value *as a result of* the time and energy needed being lower than ever?
+
+**Skills**: a by-product of the act of embarking on the endeavor of creating was, after all is said and done, you walk away with tangible skills that will serve you in the future. Because of the necessity of such a high degree of energy into acquiring these skills (hours learning, applying, troubleshooting, etc.), these skills were rare. Their rarity in the marketplace increased your employability.
+
+While creating with agents, I fear skills are no longer being nurtured and developed in the way they had been prior. It seems any challenge that would previously necessitate the creator developing their own capabilities has been deduced to a *"create this"* or *"fix this"* or *"do this"* prompt to an AI agent.
+
+I understand the argument that the important skill to measure is moving away from technical skills and into the skill of [prompt engineering](https://www.ibm.com/think/topics/prompt-engineering), basically better leveraging AI systems to achieve an outcome. I don't entirely disagree with this sentiment, though I think the degree of value derived from a prompt engineering skill is not nearly as signifiant as what degree of value was derived from technical skills of past, for a few reasons:
+
+For one, the [skill ceiling](https://en.wiktionary.org/wiki/skill_ceiling) on AI agent prompting is much lower than the skill ceiling on any technical skill previously. In other words, the difference between a "bad prompt engineer" and a "good prompt engineer" and what they can produce is actually not very big. 
+
+This month, xQc famously began vibe coding and is producing amazing virtual worlds by yelling at his AI agent to go faster, be better, "do git", etc.
+
+https://x.com/sulfuroxideseer/status/2131769392870387781?5F=rAW_IL6Rff4ILSTc7JE&s=20
+
+There certainly are techniques that a more experienced user of AI agents could share with xQc to improve the assets his AI agent creates or at least do so more efficiently. But how much better would this make the end result if the difference can be resolved only by further perseverance in prompting and describing what he want? 
+
+The gap in skill between a "bad prompt engineer" and a "good prompt engineer" is, at least in my opinion in the current day, too narrow to make a meaningful difference that would reward the good prompt engineer significantly more in the labor market. And if there was a large benefit to gain, skills of good prompt engineering can be picked by quickly as they are not particularly dense.
+
+Additionally, the skill itself of "prompting agents" is now being better-performed by AI Agents themselves. I frequently see individuals prompting an AI for a better prompt. I find this very ironic. And this is proven in the evidence that, in December 2026, agents themselves consume 10x more tokens of AI than humans do:
+
+https://x.com/elonmusk/status/2131482624455745896?I9=H30V3AL2cnMXFVmpQcQ&s=20
+
+As a result of all of this, I began to feel a sinking feeling that I am developing loose familiarity with various concepts and disciplines, but not truly any tangible *skills* in any of those areas. And I feel the skills I *did* develop in doing so (e.g. prompt engineering) will have grant little value over a short time horizon particularly due to the low skill ceiling and the threat of AI itself being better at AI.
