@@ -234,3 +234,67 @@ I now believe that a swarm of 1,000 agents at 90% of human-level intelligence wi
 Viewing it this way, I now see how "Super Intelligence" may the more appropriate term. And if this is true, if this is the conclusion we arrive at, and this is what will be demonstrated time and time again (mathematics is only the first), **how can it not also be concluded that humanity is no longer the most intelligent entity on the planet**?
 
 It seems to me that humanity may be dethroned from its position as the most intelligent species on this planet. It seems we may have given birth to a more intelligent, more capable entity. If this is the case, it will likely be the last intellectual task we will ever *need* to complete for us to continue with our progression as now any further challenges can be solved for us by this more advanced entity.
+
+## My Predictions
+Considering all of that, I have also spent time pondering what the future might hold. I find predicting the future with any degree of certainty at such an unprecedented time like this is a very difficult thing to do. I'm uncertain of what is ahead, but I have rough estimates for what is to come and what it may look like, which I'll explain below in two sections: my prediction for the **long-term** and my predictions for the **short-term**. I'm unsure of absolute time estimates on these, but I'd define the short-term as the period of change between the "old way" (pre-AI) and the "new way" (post-AI), with the long-term being the mature state of the world once we as a species has adapted to whatever is to come.
+
+### Long Term Abundance
+As we have seen above, AI will soon become more capable than humans at anything involving the digital world. Look no further than OpenAI's recent announcement of [Skydive](https://openai.com/index/meet-skydive/), a new AI system that is capable of controlling a computer in any unstructured task, often times more accurately, faster, and cheaper than a human can. You could argue that this era is already here, that it has already arived and we are living in the very early phases right now.
+
+Humanity's next focus shortly thereafter will be the physical world: building robotics to work in the physical world. 
+
+We are already seeing heavy investment into robotics. For example, Figure:
+
+https://x.com/Figure_robot/status/2135405145169047564?Ki=qM7Y3t_OXC0fUERNLgw&s=20
+
+The presence of a software-bound super intelligence available to help us design, develop, and build these robots will of course be of great help to us on this next endeavor, likely accelerating our development on a timeline that we never would have though to be imagineable originally. Humanity will rush to give the virutal super-intelligence we have created a physical body we have created in collaboration with it.
+
+Eventually physical work will be "solved" as well: robots will be far faster, far more accurate, far safer, and far cheaper than human laborers for most, if not all, physical labor tasks.
+
+Once we get to this point - the point at which all **cognitive work** and all **physical work** is more efficiently performed by a computer than a human - the cost of everything will decrease. This may be the most deflationary events in the history of humanity, surprassing the industrial revolution, printing press, etc., combined!
+
+The world economy as a whole will operate nearly autonomous with little to no human input. Humanity will be an overseer of economic production, providing guidance along the way, nudging the collective AI into working towards directions that humanity, likely via some sort of democratic system, has determined is in its best interest.
+
+Economic output will increase by orders of magnitude. The GDP of developed nations will shoot through the roof. All national debt will be paid off, and then some. Governments will leverage [soveireign wealth funds](https://en.wikipedia.org/wiki/Sovereign_wealth_fund) with ownership of the "world's AI" (whatever that may be defined as at the time) to distribute the gains of this economic output to the masses likely in some form of [universal basic income](https://en.wikipedia.org/wiki/Universal_basic_income) as employment will no longer be a viable means of making an income because no human can compete with the efficiencies of AI.
+
+This will lead to great abundance for the worlds population: abundance of wealth, abundance of health care, abundance of time for pleasure, etc. Individuals will have the freedom to pursue whatever they enjoy or find interest in, no longer with the burden of a job that they need to put food on the table.
+
+That isn't to say that people will not work at all any more: humans will have the option to work in areas that that they *still* can retain greater value than an AI can in them. Not because they are *better* at that service than AI, but because the *receiver* of the service simply *prefers them because* they are a human.
+
+People will not always choose whoever does a task most efficiently. There are areas in which a human will choose an inefficient human over an efficient AI for a service, *only* because it is fulfilled by a human and that human is relatable. A few examples come to mind:
+- A robot may provide excellent elder care cheaply, but an older person might still be willing to be much more for a human caregiver fo the conversation, companionship, and sense of connection.
+- An AI Agent Therapist may be better at listen and provide superior advice than a human therapist would, but a person may still be willing to pay for a human therapist for the human-to-human connection.
+- [A2RL](https://en.wikipedia.org/wiki/Abu_Dhabi_Autonomous_Racing_League) launched as an autonomous racing leage, racing AI-controlled cars against each other. Its events received very little interest, with observers noting they're unable to invest in the "story" behind the racing, not being able to relate to the lack of driver in the cockpit.
+- Since [Deep Blue](https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)) in 1997, computers have been superior at Chess than humans. Systems like [AlphaZero](https://deepmind.google/research/alphazero-and-muzero/) and [Leela](https://lczero.org/) frequently duel each other but often get little to no interest from human spectators. Instead, human vs. human play is still widely followed and more popular than ever.
+
+The common denominator of all of these is **human connection**; in other words, relatability. Even in a future world where AI is superior than humans in every way, I still find it likely that humans will find value by other humans, if only for being a fellow human! To what *degree* that human is willing to pay a premium over the cheaper alternative of the AI, we will see.
+
+### Short Term Turbulence
+
+
+
+
+
+
+
+
+
+### The Long Term
+- First digital world
+- Then physical world
+- Cost of everything drops to nothing as robots do it
+- UBI. Renamed from welfare/unemployment.
+- Abundance
+- Some things remain done by humans because humans prefer it.
+
+### Short Term
+- The turbulent era
+- Skills begin to shift: 
+    - Away from technical skills
+    - Into durable skills (communication, judgement, taste)
+- Eventually: realized anything done on a computer can be done better by AI.
+- Self-fulfilling prophecy:
+    - They use AI
+    - Human skills atrophy
+    - They become more dependent on AI
+- People are going to be torn from their work, their meaning, not know what to do.
