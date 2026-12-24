@@ -270,6 +270,83 @@ People will not always choose whoever does a task most efficiently. There are ar
 The common denominator of all of these is **human connection**; in other words, relatability. Even in a future world where AI is superior than humans in every way, I still find it likely that humans will find value by other humans, if only for being a fellow human! To what *degree* that human is willing to pay a premium over the cheaper alternative of the AI, we will see.
 
 ### Short Term Turbulence
+In the short term, I anticipate there will be turbulence ahead. I believe Bill Gates wrote about this topic very eloquently in his article ["The turbulent AI era is here. The choices we make now are critical."](https://www.gatesnotes.com/a-turbulent-ai-era-and-critical-choices-to-make), but I will share my thoughts on what is ahead in the short term *before* we get to the long term horizon I laid out above.
+
+For many hundreds of years, the world economy was based in the systems of free markets: incentives to innovate, rewards for those that do, and an equilibrium set by supply and demand forces. These basic principles of the free market has led to the most prosperous moments in time for our fledgling species, the time we are in now. But I feel these same principles that are so prevelant in so many aspects of life will cause challenges ahead. I touched on this in my post ["Disappearing Motes"](../disappearing-moats).
+
+In the short term, AI will begin performing more and more of the technical tasks of the world's intellectual economy. This has already started: software developers don't code anymore, lawyers don't write contacts anymore, and vendors don't write responses to RFPs anymore. 
+
+Eventually it will be realized that possession of these technical skills is no longer relevant in a world where they can be done faster, cheaper, and better by an AI. As folks begin to realize this, our capitalist-brains will move onto the next question: so what skills then *do* set me apart? Where can I find value and compete? I believe the answer will be on durable skills: communication, judgement, and taste. Folks will continue their work, but reallocating time and attention towards this end of the economy: away from *technical* skills and into *soft* skills, both intentionally and naturally as a result of economic forces.
+
+Those skills certainly will be relevant in the "long term" horizon I sketched out above, but will only be relevant as a means of economic output for a short period of time. Eventually it will be realized that *any* task that can be perfomed through a computer (outbound marketing, emails, messages, presenting, etc.) can also be performed *better* by an AI. Slowly, human workers will delegate more and more of their work to their AI: first writing emails, then drafting their own work, then making high-level decisions. This will set up a self-fulfilling cycle:
+
+1. Worker delegates to AI
+2. Worker's skills atrophy
+3. Worker becomes more dependent on AI.
+
+It will then eventually be realized that the reality is AI is performing not only most of the work, but also making most of the important high-level decisions that humans were, for a period of time, disillusioned into thinking they were the ones making, just with some help. As [Tim Pool puts it](https://www.youtube.com/watch?v=JtqP8AufO64&t=5103s), *"... what do I do when I have employees that just sits in a chair and watch [AI] do the work?"*
+
+With this realization, it will become rather clear that the economic value that humans can provide is dimminishing relatively to the value that AI can provide. Professionals with credentials such as Masters or PhDs in a domain will no longer derive economic value from that credential because no matter how knowledeable or capable they are at that domain, AI is more knowledgeable, more capable, for far cheaper. I anticipate this will be a very trying time for much of humanity as we are separated from the job, role, or income-producing activity that was seen as our identity for so long; this is a time we will have to have empathy for one another, which I described in [my previous post](../disappearing-motes).
+
+The realization at a large scale that the humans are no longer the ones driving most work/decisions that drive economic input and are instead "along for the ride" will be where the "short term" prediction I laid out will begin to transition into the "long term" one I laid out above. And this will be for the better! As Bill Gates points out, I believe there will be "turbulent" times ahead in the short term as we adapt our economy and society around this newfound invention, the greatest invention in the history of humanity; but once we get through those trying times, we will reach abundance in the long term.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
