@@ -62,9 +62,9 @@ There is so much up for interpretation as to whether we are "in the singularity"
 
 But multiple leaders in this space are of the opinion we *are* in the singularity:
 
-![elon](https://i.imgur.com/L2tMeMU.png)
+https://x.com/elonmusk/status/2132360079894528453?R5=ouJx7W8zeBtwiUn6mpM&s=20
 
-![sam](https://i.imgur.com/m956VpU.png)
+https://x.com/Singularityxsol/status/2086493339717636323
 
 One thing that *has* astonished me is the *pace of improvement* only seems to further improve - a calling card of the singularity I suppose.
 
