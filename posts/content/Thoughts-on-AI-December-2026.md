@@ -102,3 +102,44 @@ I am not pretending that I cannot understand, have empathy for, or even relate t
 Capitalism has *trained* us to behave in this way for many generations. The free market has *rewarded* individuals who behave in this way. In a [previous post of mine](../fullfillment-in-struggle), I touched on how the "playbook" has always been *good grades in school --> good university --> good internships --> good jobs*.  Your investment of time and energy into making yourself more capable made you a scarce resource, commanding a higher earning potential than someone who hadn't. Now that playbook is breaking down as the end product of this system, an intellectual and capable human being, is *no longer* the only means to intellectual output in this new world.
 
 The effects AI has had on mathematics and and the resulting reaction to these effects one was of the most striking and interesting events of 2026, one I feel we should reflect on; what we learn about ourselves may be more valuable than what has been learned about mathematics anyway.
+
+### The Pace of Advancement
+The *singularity* is defined as:
+
+> the point where AI surpasses human intelligence and can improve itself better than humans can.
+
+There is so much up for interpretation as to whether we are "in the singularity", much like there is much up for interpretation about "is this AGI?". I won't pretend to fully understand the singularity, nor do I have intimate knowledge of the latest frontier model capabilities that are being developed internally at the top labs right now. 
+
+But multiple leaders in this space are of the opinion we *are* in the singularity:
+
+![elon](https://i.imgur.com/L2tMeMU.png)
+
+![sam](https://i.imgur.com/m956VpU.png)
+
+One thing that *has* astonished me is the *pace of improvement* only seems to further improve - a calling card of the singularity I suppose.
+
+https://x.com/alexalbert__/status/2135100921264971953?M5=NDW9waUCSjJDHtIedp4&s=20
+
+The post above shows the results of the **same prompt** (`A pelican riding a bicycle. Take it as far as it can possibly go.`) used on **the best model** at the **beginning of 2026** versus the **end of 2026**. I cannot even begin to describe how big of a leap forward this is in capability. The complexity involved is stunning.
+
+Anthropic reported in mid-December in [a post](https://www.anthropic.com/institute/scaling-agents) that the quantity of work achieved in March 2026 was achieved within only 3.8 hours in October 2026, thanks to the enlisted help of AI and the advancements of AI in that time:
+
+![anthropic work](https://i.imgur.com/Dzxp1h9.png)
+
+There have also been isolated demonstrations of the amount of intellectual capability these latest frontier models now possess.
+
+`gpt-6.3-astra` drawing what is being written on a piece of paper based only on a video of the top of the pen.
+
+https://x.com/skalskip92/status/2132156440534270400?R5=7Qjaq0_qHQ3LleWwyeI&s=20
+
+Simulating guitar physics:
+
+https://x.com/_mnat_/status/2131961432640258138?Ob=w0o927Rta5ti9O2QQl8&s=20
+
+Building incredible 3D worlds:
+
+https://x.com/mustafasuleyman/status/2131501385678225431?R5=CktGoX4uJc-3WTH3EeA&s=20
+
+Like I said above, the most impressive aspect of these I feel is not the product itself or whatever was produced, it was *how* the model got to the resulting product. I know myself first hand just how sophisticated code can get, even for my, in comparison, extremely simple projects. And as the code needs to get more complex, its creator must apply strong problem solving skills, strong reasoning skills, high level architecture skills, etc. to achieve this. To produce these results, the latest frontier models must truly be intellectual to a point that, at this point, is beyond my own comprehension and beyond the comprehension of most of society.
+
+The pace of advancement only seems to be increasing. And my perception of the latest advancements is less of *"this tool become more helpful to me"* to *"this model is far more intelligent than me"*.
