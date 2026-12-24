@@ -8,7 +8,7 @@ It is *amazing* to me how much has changed in less than 2.5 years since that art
 This article is a retrospective of recent history. I'll share my thoughts in three sections:
 1. The AI developments I've found most remarkable
 2. My predictions for the future of the world economy
-3. Looking ahead, where I will focus my energy and time
+3. The question I'm left with: where should I focus my energy and time?
 
 This article does not necessarily represent the views of my employer or any other organization I am affiliated with.
 
@@ -23,7 +23,7 @@ For the first time, it became obvious that you can *truly* delegate not a partic
 What was even more of a mind-warp for me was educating myself on the latest features and capabilities that Microsoft's product group was shipping to the public: [agent skills](https://agentskills.io/home). This was the first moment I realized that the *new feature* that was being shipped by Redmond was *not* code that extended a product with a new feature, but *plain-english instructions* for how an AI should behave to build out whatever feature the user asked for. The vote of confidence an individual in the field (where I work) gives to AI in problem solving is one thing, but to see our product group themselves focus energy not on building new capabilities, but on building *instructions* for AI to build new capabilities and shipping those instructions, that was certainly an inflection point. A clear indicator of which basket(s) we are placing our eggs in.
 
 ### Mathematics was "Vaporized"
-In October 2026, and in the following months, OpenAI and Anthropic both have been releasing a series of papers detailing proofs of famous problems that have been open for decades and sometimes even centuries. These are mathematical problems that the world's brightest mathematicians across numerous generations have been chipping away at, trying to solve, with no success. For example: the [Riemann hypothesis](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/), [Navier-Stokes](https://openai.com/index/navier-stokes-solution/), and [VP=VNP](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026).
+Beginning in September 2026, OpenAI and Anthropic have been releasing papers claiming proofs of famous problems that have been open for decades and sometimes even centuries. These are mathematical problems that the world's brightest mathematicians across numerous generations have been chipping away at, trying to solve, with no success. For example: the [Riemann hypothesis](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) and [Navier-Stokes](https://openai.com/index/navier-stokes-solution/).
 
 This event, I believe, is one of the most striking of 2026, for a few reasons:
 1. It is an incredible demonstration of the raw intellectual power agents, but more specifically *swarms* of agents, have.
@@ -31,7 +31,7 @@ This event, I believe, is one of the most striking of 2026, for a few reasons:
 
 #1 is obvious. The solution of *many* [millennium prize problems](https://www.claymath.org/millennium-problems/) in such a short span of time as a "side-hustle" demonstration by OpenAI/Anthropic is astonishing and a testament to the intellectual prowess these models possess at pushing the frontier - more on that later. Swarms of agents have clearly demonstrated a greater intellectual capability in a matter of months than swarms of the world's greatest human minds could achieve for hundreds of years.
 
-But #2 I feel is where I feel the most interesting and consequential questions reside. Mathematics, like almost any intellectual-frontier STEM field, has long positioned itself as the frontier of capability, the frontier of achievement, with the purpose of advancing human capabilities, benefitting all other industries/sectors and STEM-related fields. Mathematic discovery, therefore, was viewed as "points on the scoreboard" in this direction. Every new breakthrough and discovery was viewed as an achievement by the community, a step in the right direction, and evidence of the importance of the field.
+But #2 I feel is where I feel the most interesting and consequential questions reside. Mathematics, like almost any intellectual-frontier STEM field, has long positioned itself as the frontier of capability, the frontier of achievement, with the purpose of advancing human capabilities, benefitting all other industries/sectors and STEM-related fields. Mathematical discovery, therefore, was viewed as "points on the scoreboard" in this direction. Every new breakthrough and discovery was viewed as an achievement by the community, a step in the right direction, and evidence of the importance of the field.
 
 So a greater amount of mathematical discovery and achievement in the past 3 months than in the past 30 years combined - you would think news of this would be welcomed by residents of the industry. It wasn't. It was met with a mixture of emotions: rejection, resentment, confusion, and solace.
 
@@ -49,7 +49,7 @@ Moments like these are unprecedented. But if we reflect, it gives us a very spec
 
 I am not pretending that I cannot understand, have empathy for, or even relate to the emotions these mathematicians are experiencing; I certainly can. In fact, I feel the amount of empathy I have for them is greater than that of the average person. 
 
-Capitalism has *trained* us to behave in this way for many generations. The free market has *rewarded* individuals who behave in this way. In a [previous post of mine](../fullfillment-in-struggle), I touched on how the "playbook" has always been *good grades in school --> good university --> good internships --> good jobs*.  Your investment of time and energy into making yourself more capable made you a scarce resource, commanding a higher earning potential than someone who hadn't. Your value was largely determined by how rare you have made yourself by virtue of your capability in a given field. Now that playbook is breaking down as the end product of this system, an intellectual and capable human being, is *no longer* the only means to intellectual output in this new world.
+Capitalism has *trained* us to behave in this way for many generations. The free market has *rewarded* individuals who behave in this way. In a [previous post of mine](../fulfillment-in-struggle), I touched on how the "playbook" has always been *good grades in school --> good university --> good internships --> good jobs*.  Your investment of time and energy into making yourself more capable made you a scarce resource, commanding a higher earning potential than someone who hadn't. Your value was largely determined by how rare you have made yourself by virtue of your capability in a given field. Now that playbook is breaking down as the end product of this system, an intellectual and capable human being, is *no longer* the only means to intellectual output in this new world.
 
 The effects AI has had on mathematics and the resulting reaction to these effects was of the most striking and interesting events of 2026, one I feel we should reflect on; what we learn about ourselves may be more valuable than what has been learned about mathematics anyway.
 
@@ -72,7 +72,7 @@ https://x.com/alexalbert__/status/2135100921264971953?M5=NDW9waUCSjJDHtIedp4&s=2
 
 The post above shows the results of the **same prompt** (`A pelican riding a bicycle. Take it as far as it can possibly go.`) used on **the best model** at the **beginning of 2026** versus the **end of 2026**. I cannot even begin to describe how big of a leap forward this is in capability. The complexity involved is stunning.
 
-Anthropic reported in mid-December in [a post](https://www.anthropic.com/institute/scaling-agents) that the quantity of work achieved in March 2026 was achieved within only 3.8 hours in October 2026, thanks to the enlisted help of AI and the advancements of AI in that time:
+Anthropic reported in mid-December in [a post](https://www.anthropic.com/institute/scaling-agents) that its agents produced the equivalent of their entire March 2026 work volume in just 3.8 hours in October. This reflects, among other changes, the use of more agents; Anthropic cautions that it is not a direct measure of AI capability growth:
 
 ![anthropic work](https://i.imgur.com/Dzxp1h9.png)
 
@@ -125,7 +125,7 @@ I've spent a significant amount of time reflecting on why this is. It reminds me
 
 **Pride**: reflecting on my years of creating, I can make the observation that the *end result* maybe was never the entire goal of me embarking on the endeavor in the first place. While that was the leading motivating factor to begin with, the journey of creating I eventually began to enjoy even more: the troubleshooting, the problem solving, the reasoning, etc. This is what engineering is, or at least was; applying intellect to solve challenging problems with novel solutions.
 
-Creating something challenging always left me with a feeling of personal pride. That "ah-ha" moment once you figure something out after reasoning through something for so long. The satisfaction of acquiring a new skill that you can repurpose on other projects down the line. I wrote about it in [my previous post "Fulfillment in Struggle"](../fullfillment-in-struggle): humans thrive on overcoming challenges. The "I did that" and "I turned a challenge into a solution" feeling is often what drives the dopamine response in our brains.
+Creating something challenging always left me with a feeling of personal pride. That "ah-ha" moment once you figure something out after reasoning through something for so long. The satisfaction of acquiring a new skill that you can repurpose on other projects down the line. I wrote about it in [my previous post "Fulfillment in Struggle"](../fulfillment-in-struggle): humans thrive on overcoming challenges. The "I did that" and "I turned a challenge into a solution" feeling is often what drives the dopamine response in our brains.
 
 In comparison to years past, I feel little to no pride after receiving an amazing app after investing only the time and energy of writing a *"write me an amazing app"* prompt. [This post by Raffaele Pizzari](https://pixari.dev/posts/when-the-hard-part-was-the-point/) puts this into words better than I can.
 
@@ -143,7 +143,7 @@ Even if that time and energy needed to create that product is, thanks to AI, low
 
 **Skills**: a by-product of the act of embarking on the endeavor of creating was, after all is said and done, you walk away with tangible skills that will serve you in the future. Because of the necessity of such a high degree of energy into acquiring these skills (hours learning, applying, troubleshooting, etc.), these skills were rare. Their rarity in the marketplace increased your employability.
 
-While creating with agents, I fear skills are no longer being nurtured and developed in the way they had been prior. It seems any challenge that would previously necessitate the creator developing their own capabilities has been deduced to a *"create this"* or *"fix this"* or *"do this"* prompt to an AI agent.
+While creating with agents, I fear skills are no longer being nurtured and developed in the way they had been prior. It seems any challenge that would previously necessitate the creator developing their own capabilities has been reduced to a *"create this"* or *"fix this"* or *"do this"* prompt to an AI agent.
 
 I understand the argument that the important skill to measure is moving away from technical skills and into the skill of [prompt engineering](https://www.ibm.com/think/topics/prompt-engineering), basically better leveraging AI systems to achieve an outcome. I don't entirely disagree with this sentiment, though I think the degree of value derived from a prompt engineering skill is not nearly as significant as what degree of value was derived from technical skills of past, for a few reasons:
 
@@ -164,7 +164,7 @@ https://x.com/elonmusk/status/2131482624455745896?I9=H30V3AL2cnMXFVmpQcQ&s=20
 As a result of all of this, I began to feel a sinking feeling that I am developing loose familiarity with various concepts and disciplines, but not truly any tangible *skills* in any of those areas. And I feel the skills I *did* develop in doing so (e.g. prompt engineering) will grant little value over a short time horizon particularly due to the low skill ceiling and the threat of AI itself being better at AI.
 
 ### Super Intelligence
-On September 29, 2026 President Trump signed [Executive Order 14434](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/), replacing "Artificial Intelligence" with "Super Intelligence" in official communications and documents. 
+On September 29, 2026 President Trump signed [Executive Order 14434](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/), directing the executive branch, to the extent permitted by law, to use "Super Intelligence" in specified communications and non-statutory documents. 
 
 My original reaction was confusion as I felt "artificial" felt like the correct term to use for it. For a few years now, I have held the belief that AI systems (i.e. frontier large language models) *expanded the frontier of individual humans* but did *not expand the frontier of humanity*. Allow me to explain:
 
@@ -236,7 +236,7 @@ Those skills certainly will be relevant in the "long term" horizon I sketched ou
 
 It will then eventually be realized that the reality is AI is performing not only most of the work, but also making most of the important high-level decisions that humans were, for a period of time, disillusioned into thinking they were the ones making, just with some help. As [Tim Pool puts it](https://www.youtube.com/watch?v=JtqP8AufO64&t=5103s), *"... what do I do when I have employees that just sits in a chair and watch [AI] do the work?"*
 
-With this realization, it will become rather clear that the economic value that humans can provide is diminishing relative to the value that AI can provide. Professionals with credentials such as Masters or PhDs in a domain will no longer derive economic value from that credential because no matter how knowledgeable or capable they are at that domain, AI is more knowledgeable, more capable, for far cheaper. I anticipate this will be a very trying time for much of humanity as we are separated from the job, role, or income-producing activity that was seen as our identity for so long; this is a time we will have to have empathy for one another, which I described in [my previous post](../disappearing-motes).
+With this realization, it will become rather clear that the economic value that humans can provide is diminishing relative to the value that AI can provide. Professionals with credentials such as Masters or PhDs in a domain will no longer derive economic value from that credential because no matter how knowledgeable or capable they are at that domain, AI is more knowledgeable, more capable, for far cheaper. I anticipate this will be a very trying time for much of humanity as we are separated from the job, role, or income-producing activity that was seen as our identity for so long; this is a time we will have to have empathy for one another, which I described in [my previous post](../disappearing-moats).
 
 The realization at a large scale that the humans are no longer the ones driving most work/decisions that drive economic input and are instead "along for the ride" will be where the "short term" prediction I laid out will begin to transition into the "long term" one I laid out above. And this will be for the better! As Bill Gates points out, I believe there will be "turbulent" times ahead in the short term as we adapt our economy and society around this newfound invention, the greatest invention in the history of humanity; but once we get through those trying times, we will reach abundance in the long term.
 
