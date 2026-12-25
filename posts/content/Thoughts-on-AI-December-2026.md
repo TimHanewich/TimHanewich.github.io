@@ -8,7 +8,7 @@ date: 2026-12-25
 # My Thoughts on AI in December 2026
 ![img](https://i.imgur.com/4QTe5ln.jpeg)
 
-*This article was written entirely by me, without AI. The ideas, words, and any typos are my own."*
+*This article was written entirely by me, without AI. The ideas, words, and any typos are my own.*
 
 We have now arrived at the very end of the year which, with things slowing down, has given me the opportunity for some reflection on the past year and what may be ahead in 2027 and beyond. While I've certainly been reflecting over the past twelve months, it isn't often I get a quiet period of several days strung together in relative calmness to do so.
 
