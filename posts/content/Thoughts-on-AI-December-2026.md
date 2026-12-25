@@ -34,17 +34,17 @@ I wanted to dive in, learn more. What mechanisms or systems or capabilities exis
 This was the first moment I realized that the *new feature* that was being shipped by Redmond was *not* code that extended a product with a new feature, but *plain-english instructions* for how an AI should behave to build out whatever feature the user asked for. To see our product group themselves focus energy not on building new capabilities, but on building *instructions* for AI to build new capabilities and shipping those instructions, that was certainly an inflection point. A clear indicator of which basket(s) we are placing our eggs in.
 
 ### Mathematics was "Vaporized"
-Beginning in September 2026, OpenAI and Anthropic have been releasing papers claiming proofs of famous problems that have been open for decades and sometimes even centuries. These are mathematical problems that the world's brightest mathematicians across numerous generations have been chipping away at, trying to solve, with no success. For example: the [Riemann hypothesis](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) and [Navier-Stokes](https://openai.com/index/navier-stokes-solution/).
+Beginning in September 2026, OpenAI and Anthropic began releasing papers claiming proofs of famous math problems that have been open for decades and sometimes even centuries. These are problems that the world's brightest mathematicians across numerous generations have been chipping away at, trying to solve, with no success. For example: the [Riemann hypothesis](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) and [Navier-Stokes](https://openai.com/index/navier-stokes-solution/).
 
-This event, I believe, is one of the most striking of 2026, for a few reasons:
+I find this situation as one of the most striking moments of 2026, for a few reasons:
 1. It is an incredible demonstration of the raw intellectual power agents, but more specifically *swarms* of agents, have.
 2. The negative response to the discoveries, both by mathematicians within the field and external observers.
 
-#1 is obvious. The solution of *many* [millennium prize problems](https://www.claymath.org/millennium-problems/) in such a short span of time as a "side-hustle" demonstration by OpenAI/Anthropic is astonishing and a testament to the intellectual prowess these models possess at pushing the frontier - more on that later. Swarms of agents have clearly demonstrated a greater intellectual capability in a matter of months than swarms of the world's greatest human minds could achieve for hundreds of years.
+#1 is obvious. The solution of *multiple* [millennium prize problems](https://www.claymath.org/millennium-problems/) in such a short span of time as a "side-mission" demonstration by OpenAI/Anthropic is astonishing and a testament to the intellectual prowess these models possess at pushing the frontier - more on that later. Swarms of agents have clearly demonstrated a greater intellectual capability in a matter of months than swarms of the world's greatest human minds could achieve for hundreds of years.
 
-But #2 I feel is where I feel the most interesting and consequential questions reside. Mathematics, like almost any intellectual-frontier STEM field, has long positioned itself as the frontier of capability, the frontier of achievement, with the purpose of advancing human capabilities, benefitting all other industries/sectors and STEM-related fields. Mathematical discovery, therefore, was viewed as "points on the scoreboard" in this direction. Every new breakthrough and discovery was viewed as an achievement by the community, a step in the right direction, and evidence of the importance of the field.
+But #2 I feel is where the most interesting and consequential observations reside. Mathematics, like almost any intellectual-frontier STEM field, has long positioned itself as the frontier of capability, the frontier of achievement, with the purpose of advancing human capabilities, benefitting all other industries/sectors and STEM-related fields. Mathematical discovery itself, therefore, was viewed as "points on the scoreboard" for the field, in the right direction. Every new breakthrough and discovery was viewed as an achievement by the community, a step in the right direction, and evidence of positive progress in this the field.
 
-So a greater amount of mathematical discovery and achievement in the past 3 months than in the past 30 years combined - you would think news of this would be welcomed by residents of the industry. It wasn't. It was met with a mixture of emotions: rejection, resentment, confusion, and solace.
+So a greater amount of mathematical discovery and achievement in the past 3 months than in the past 30 years combined - you would think news of this would be welcomed, even *celebrated*, by residents of the industry. It wasn't. It was met with a mixture of emotions: rejection, resentment, confusion, and solace.
 
 ![fury](https://i.imgur.com/kBBTVMe.png)
 
@@ -52,15 +52,23 @@ So a greater amount of mathematical discovery and achievement in the past 3 mont
 
 ![cries](https://i.imgur.com/lzdM9xU.png)
 
-Amongst the greatest discovery within a field *about* discovery, this particular discovery, because of where it came from, is not being welcomed. I believe this is maybe one of the most striking phenomena of 2026 which will likely set a precedent for decades to come across a number of industries.
+These particular recent discoveries released by top AI labs, because of who/what discovered them, is not being welcomed. I believe this is maybe one of the most striking phenomena of 2026 which will likely set a precedent for decades to come across a number of industries.
 
 The dismissal of these discoveries and proofs *because* they originate from an AI (of seemingly greater intelligence/capability) calls into question the motivating factors of mathematicians. Was it ever really about discovery? Was it ever really about pushing the frontier of humanity forward? Or, for these individuals, was it more so about personal achievement, prestige, and intellectual pride *in pursuit of* the mathematical discovery, with the discovery itself being a secondary, fortunate by-product?
 
-Moments like these are unprecedented. But if we reflect, it gives us a very special opportunity to look in the mirror and ask ourselves what all of this was ever really about in the first place. Have we become a society in which achievement, prestige, fortune, and work have become such a part of our identity that is now our *primary* goal? The service of self?
+Moments like these are unprecedented. But if we reflect, it gives us a very special opportunity to look in the mirror and ask ourselves what all of this was ever really about in the first place. Have we become a society in which achievement, prestige, fortune, and work have become such a part of our identity that is now our *primary* goal? All in service of self image?
 
-I am not pretending that I cannot understand, have empathy for, or even relate to the emotions these mathematicians are experiencing; I certainly can. In fact, I feel the amount of empathy I have for them is greater than that of the average person. 
+I am not pretending that I cannot understand, have empathy for, or even relate to the emotions these mathematicians are experiencing; I certainly can. In fact, I feel the amount of empathy I lend for them is greater than that of the average person. 
 
-Capitalism has *trained* us to behave in this way for many generations. The free market has *rewarded* individuals who behave in this way. In a [previous post of mine](../fulfillment-in-struggle), I touched on how the "playbook" has always been *good grades in school --> good university --> good internships --> good jobs*.  Your investment of time and energy into making yourself more capable made you a scarce resource, commanding a higher earning potential than someone who hadn't. Your value was largely determined by how rare you have made yourself by virtue of your capability in a given field. Now that playbook is breaking down as the end product of this system, an intellectual and capable human being, is *no longer* the only means to intellectual output in this new world.
+I have been surprised to see so much public shaming of the mathematicians during thier time of grief:
+
+https://x.com/clashreport/status/2129844768167358601?Ow=mVnh-XDGnDLfHROwqhM&s=20
+
+![tears](https://i.imgur.com/IQi0tKz.png)
+
+![terrance tao](https://i.imgur.com/ImvLM8V.png)
+
+I don't agree with the shaming. Capitalism has *trained* us to behave in this way for many generations. The free market has *rewarded* individuals who behave in this way. In a [previous post of mine](../fulfillment-in-struggle), I touched on how the "playbook" has always been *good grades in school --> good university --> good internships --> good jobs*.  Your investment of time and energy into making yourself more capable made you a scarce resource, commanding a higher earning potential than someone who hadn't. Your value was largely determined by how rare you have made yourself by virtue of your capability in a given field. Now that playbook is breaking down as the end product of this system, an intellectual and capable human being, is *no longer* the only means to intellectual output in this new world.
 
 The effects AI has had on mathematics and the resulting reaction to these effects was of the most striking and interesting events of 2026, one I feel we should reflect on; what we learn about ourselves may be more valuable than what has been learned about mathematics anyway.
 
