@@ -12,9 +12,7 @@ https://timh.ai/posts/thoughts-on-ai-december-2026/
 
 ## 2. In the coming weeks
 
-AI has made it easier than ever for me to create. But strangely, my motivation to create has subsided.
-
-I've spent a lot of time thinking about why. Part of it is that I enjoyed the process: solving a difficult problem, learning a skill, and feeling proud of what I built. Asking an agent to do the work doesn't give me the same feeling.
+AI has made it easier than ever to create. But I’ve noticed that when I delegate the problem-solving, I miss some of the learning and satisfaction that drew me to building in the first place.
 
 I wrote about this in my recent post, along with what I think it means for the value of the things we create and the skills we develop along the way.
 
