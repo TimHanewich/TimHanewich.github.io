@@ -4,17 +4,15 @@
 
 I just published my thoughts on AI as we close out 2026.
 
-This year changed how I think about what AI can do, what skills are worth developing, and what it means to be a creator. I also found myself asking a question I don't have a strong answer to yet: where should I focus my time and energy now?
+This year changed how I think about what AI can do, what skills are worth developing, and what it means to be a creator. I also found myself pondering where should I focus my time and energy.
 
 I wrote about the developments that shaped my thinking, my predictions for the economy, and the tension between short-term disruption and long-term abundance.
-
-I'd be interested to hear how your thinking has changed this year.
 
 https://timh.ai/posts/thoughts-on-ai-december-2026/
 
 ## 2. In the coming weeks
 
-AI has made it easier than ever for me to create. Strangely, my motivation to create has dropped.
+AI has made it easier than ever for me to create. But strangely, my motivation to create has subsided.
 
 I've spent a lot of time thinking about why. Part of it is that I enjoyed the process: solving a difficult problem, learning a skill, and feeling proud of what I built. Asking an agent to do the work doesn't give me the same feeling.
 
@@ -49,7 +47,7 @@ https://timh.ai/posts/thoughts-on-ai-december-2026/
 
 I've been asking myself the same question over and over: where should I invest my time and energy as AI advances?
 
-I used to feel confident that learning technical skills would serve me throughout my career. Now I'm less certain about which skills will retain economic value, and for how long.
+I used to feel confident that learning technical skills would serve me throughout my career. Now I'm less certain about which skills will retain economic value and for how long.
 
 I don't have a strong answer yet. In my latest article, I tried to lay out the observations and predictions behind the question. I plan to share more of my thinking in a follow-up post.
 
