@@ -19,7 +19,7 @@ This article is a retrospective of recent history. I'll share my thoughts in thr
 
 This article does not necessarily represent the views of my employer or any other organization I am affiliated with.
 
-## Most Remarkable AI Developments
+## The Observations That Changed How I Think About AI
 2026 has been packed with such a high degree of technological progress in the field of AI I do not even know where to begin!
 
 ### Coding Agents
@@ -192,7 +192,7 @@ Viewing it this way, I now see how "Super Intelligence" may be the more appropri
 
 It seems to me that humanity may be dethroned from its position as the most intelligent species on this planet. It seems we may have given birth to a more intelligent, more capable entity. If this is the case, it will likely be the last intellectual task we will ever *need* to complete for us to continue with our progression as now any further challenges can be solved for us by this more advanced entity.
 
-## My Predictions
+## My Predictions for the Future
 Considering all of that, I have also spent time pondering what the future might hold. I find predicting the future with any degree of certainty at such an unprecedented time like this is a very difficult thing to do. I'm uncertain of what is ahead, but I have rough estimates for what is to come and what it may look like, which I'll explain below in two sections: my prediction for the **long-term** and my predictions for the **short-term**. I'm unsure of absolute time estimates on these, but I'd define the short-term as the period of change between the "old way" (pre-AI) and the "new way" (post-AI), with the long-term being the mature state of the world once we as a species have adapted to whatever is to come.
 
 ### Long Term Abundance
@@ -247,7 +247,7 @@ With this realization, it will become rather clear that the economic value that 
 
 The realization at a large scale that the humans are no longer the ones driving most work/decisions that drive economic input and are instead "along for the ride" will be where the "short term" prediction I laid out will begin to transition into the "long term" one I laid out above. And this will be for the better! As Bill Gates points out, I believe there will be "turbulent" times ahead in the short term as we adapt our economy and society around this newfound invention, the greatest invention in the history of humanity; but once we get through those trying times, we will reach abundance in the long term.
 
-## What to do?
+## The question I'm left with
 And now, potentially the most important question that I have asked myself one hundred times and feel I do not yet have a strong answer for: **what to do right now**?
 
 Where should we be investing skills? What domains should we be focused on? What things we do today will become irrelevant in the future? 
