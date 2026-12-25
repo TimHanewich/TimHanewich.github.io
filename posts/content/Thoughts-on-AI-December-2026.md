@@ -20,7 +20,9 @@ This article is a retrospective of recent history. I'll share my thoughts in thr
 This article does not necessarily represent the views of my employer or any other organization I am affiliated with.
 
 ## The Observations That Changed How I Think About AI
-2026 has been packed with such a high degree of technological progress in the field of AI I do not even know where to begin!
+2026 has been packed with so much technological progress in the field of AI. I feel like the quantity of progress over the past nine months would normally be spread over over a 10 year period under normal development circumstances that we saw *before* the [AI Boom](https://en.wikipedia.org/wiki/AI_boom) we find ourselves in now. 
+
+In this section I will share the particular moments in 2026 that come to mind that were worldview changing for me; the "big ones" that made me pause, step back, and reflect on what ramifications this will have.
 
 ### Coding Agents
 I'll start in March 2026. March 2026 marked the first time I got my hands on and directly experienced a [coding agent](https://docs.grok.com/build/agents-window/help/ai-features/coding-agents), in my case the [GitHub Copilot CLI](https://docs.github.com/copilot/concepts/agents/copilot-cli/about-copilot-cli). I've [written about coding agents before and their power](../when-ai-replaces-you), but I will never forget the mind-warping effect using the product had on me. 
