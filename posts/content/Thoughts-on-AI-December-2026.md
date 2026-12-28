@@ -95,7 +95,7 @@ https://x.com/alexalbert__/status/2135100921264971953?M5=NDW9waUCSjJDHtIedp4&s=2
 
 The post above shows the results of the **same prompt** ("`A pelican riding a bicycle. Take it as far as it can possibly go.`") used on **the best model** at the **beginning of 2026** versus the **end of 2026**. I cannot even begin to describe how big of a leap forward this is in capability. The complexity involved is stunning.
 
-Anthropic reported in mid-December in [a post](https://www.anthropic.com/institute/scaling-agents) that its agents produced the equivalent of their entire March 2026 work volume in just 3.8 hours in October. This reflects, among other changes, the use of more agents; Anthropic cautions that it is not a direct measure of AI capability growth:
+Anthropic reported in mid-December in [a post](https://www.anthropic.com/institute/scaling-agents) that its agents produced the equivalent of their entire March 2026 work volume in just 3.8 hours in October:
 
 ![anthropic work](https://i.imgur.com/Dzxp1h9.png)
 
